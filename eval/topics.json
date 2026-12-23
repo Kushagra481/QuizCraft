@@ -1,9 +1,62 @@
 {
- "covered": ["why evaporation cools things", "the Tyndall effect", "conservation of mass in reactions",
-  "Bohr's model of the atom", "osmosis", "xylem and phloem", "acceleration", "inertia", "buoyancy",
-  "kinetic energy", "echoes", "crop rotation"],
- "not_covered": ["Ohm's law", "refraction of light through lenses", "the human digestive system",
-  "the pH scale", "DNA replication", "the photoelectric effect", "plate tectonics",
-  "Mendel's laws of inheritance", "nuclear fission", "the periodic table",
-  "the French Revolution", "Shakespeare's sonnets"]
+ "tuning": {
+  "covered": [
+   "why evaporation cools things",
+   "the Tyndall effect",
+   "conservation of mass in reactions",
+   "Bohr's model of the atom",
+   "osmosis",
+   "xylem and phloem",
+   "acceleration",
+   "inertia",
+   "buoyancy",
+   "kinetic energy",
+   "echoes",
+   "crop rotation"
+  ],
+  "not_covered": [
+   "Ohm's law",
+   "refraction of light through lenses",
+   "the human digestive system",
+   "the pH scale",
+   "DNA replication",
+   "the photoelectric effect",
+   "plate tectonics",
+   "Mendel's laws of inheritance",
+   "nuclear fission",
+   "the periodic table",
+   "the French Revolution",
+   "Shakespeare's sonnets"
+  ]
+ },
+ "held_out": {
+  "covered": [
+   "sublimation",
+   "stomata",
+   "isobars",
+   "lysosomes",
+   "uses of ultrasound",
+   "valency",
+   "weed control",
+   "cardiac muscle",
+   "plastids",
+   "bee-keeping",
+   "momentum",
+   "power and the watt"
+  ],
+  "not_covered": [
+   "how vaccines work",
+   "hormones and glands",
+   "the ozone layer",
+   "the planets of the solar system",
+   "magnets and magnetic fields",
+   "how cancer develops",
+   "the steps of photosynthesis",
+   "reactions of acids and bases",
+   "the chambers of the human heart",
+   "electric circuits",
+   "how kidneys make urine",
+   "climate change"
+  ]
+ }
 }

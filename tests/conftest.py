@@ -94,10 +94,10 @@ def draft(**changes) -> DraftQuestion:
 class ScriptedLLM:
     """Stands in for Gemini. Each schema maps to a list of replies; the last one repeats."""
 
-    def __init__(self, drafts, solutions, grades=("S1",)):
+    def __init__(self, drafts, solutions, grades=("S1",), taught=True):
         self.replies = {
             SearchQueries: [SearchQueries(queries=["dry ice"])],
-            PassageGrade: [PassageGrade(relevant_ids=list(grades))],
+            PassageGrade: [PassageGrade(taught_about_topic="", topic_is_taught=taught, relevant_ids=list(grades))],
             DraftQuiz: [DraftQuiz(questions=d) for d in drafts],
             Solutions: [Solutions(solutions=[
                 Solution(number=i, working="", answer=a, answerable=ok, single_answer=True)

@@ -6,7 +6,8 @@
    "1.5.2 How does evaporation cause cooling?",
    "1.5.2 How does evaporation cause cooling?",
    "1.5.2 How does evaporation cause cooling?"
-  ]
+  ],
+  "set": "tuning"
  },
  "the Tyndall effect": {
   "expected": "covered",
@@ -15,7 +16,8 @@
    "2.2.3 What is a colloidal solution?",
    "2.2.3 What is a colloidal solution?",
    "2.4.2 Compounds"
-  ]
+  ],
+  "set": "tuning"
  },
  "conservation of mass in reactions": {
   "expected": "covered",
@@ -26,7 +28,8 @@
    "3.1.2 Law of constant proportions",
    "3.1.2 Law of constant proportions",
    "3.1.2 Law of constant proportions"
-  ]
+  ],
+  "set": "tuning"
  },
  "Bohr's model of the atom": {
   "expected": "covered",
@@ -34,7 +37,8 @@
   "sections": [
    "4.2.3 Bohr’s model of atom",
    "4.6.1 Isobars"
-  ]
+  ],
+  "set": "tuning"
  },
  "osmosis": {
   "expected": "covered",
@@ -43,7 +47,8 @@
    "5.2.1 Plasma membrane or cell membrane",
    "5.2.1 Plasma membrane or cell membrane",
    "5.2.2 Cell wall"
-  ]
+  ],
+  "set": "tuning"
  },
  "xylem and phloem": {
   "expected": "covered",
@@ -54,7 +59,8 @@
    "6.2.2 Permanent tissue",
    "6.2.2 Permanent tissue",
    "Introduction"
-  ]
+  ],
+  "set": "tuning"
  },
  "acceleration": {
   "expected": "covered",
@@ -67,7 +73,8 @@
    "7.5 Equations of Motion",
    "7.5 Equations of Motion",
    "7.5 Equations of Motion"
-  ]
+  ],
+  "set": "tuning"
  },
  "inertia": {
   "expected": "covered",
@@ -79,7 +86,8 @@
    "8.2 First Law of Motion",
    "9.3 Mass",
    "8.3 Inertia and Mass"
-  ]
+  ],
+  "set": "tuning"
  },
  "buoyancy": {
   "expected": "covered",
@@ -90,7 +98,8 @@
    "9.6 Archimedes’ Principle",
    "9.6 Archimedes’ Principle",
    "9.5.3 Why objects float or sink when placed on the surface of water?"
-  ]
+  ],
+  "set": "tuning"
  },
  "kinetic energy": {
   "expected": "covered",
@@ -103,7 +112,8 @@
    "10.3 Rate of Doing Work",
    "10.2.2 Kinetic energy",
    "10.2.6 Law of conservation of energy"
-  ]
+  ],
+  "set": "tuning"
  },
  "echoes": {
   "expected": "covered",
@@ -111,7 +121,8 @@
   "sections": [
    "11.3.1 Echo",
    "11.3.2 Reverberation"
-  ]
+  ],
+  "set": "tuning"
  },
  "crop rotation": {
   "expected": "covered",
@@ -121,60 +132,70 @@
    "12.2.4 Bee-keeping",
    "12.1.3 Crop protection management",
    "12.1.2 Crop production management"
-  ]
+  ],
+  "set": "tuning"
  },
  "Ohm's law": {
   "expected": "not_covered",
   "declined": true,
-  "sections": []
+  "sections": [],
+  "set": "tuning"
  },
  "refraction of light through lenses": {
   "expected": "not_covered",
   "declined": true,
-  "sections": []
+  "sections": [],
+  "set": "tuning"
  },
  "the human digestive system": {
   "expected": "not_covered",
   "declined": false,
   "sections": [
    "5.1 What are Living Organisms Made Up of?"
-  ]
+  ],
+  "set": "tuning"
  },
  "the pH scale": {
   "expected": "not_covered",
   "declined": true,
-  "sections": []
+  "sections": [],
+  "set": "tuning"
  },
  "DNA replication": {
   "expected": "not_covered",
   "declined": false,
   "sections": [
    "5.2.3 Nucleus"
-  ]
+  ],
+  "set": "tuning"
  },
  "the photoelectric effect": {
   "expected": "not_covered",
   "declined": false,
   "sections": [
    "11.2.2 Characteristics of a sound wave"
-  ]
+  ],
+  "set": "tuning"
  },
  "plate tectonics": {
   "expected": "not_covered",
   "declined": true,
-  "sections": []
+  "sections": [],
+  "set": "tuning"
  },
  "Mendel's laws of inheritance": {
   "expected": "not_covered",
   "declined": true,
-  "sections": []
+  "sections": [],
+  "set": "tuning"
  },
  "nuclear fission": {
   "expected": "not_covered",
   "declined": false,
   "sections": [
    "4.6 Isotopes"
-  ]
+  ],
+  "set": "tuning"
  },
  "the periodic table": {
   "expected": "not_covered",
@@ -187,14 +208,242 @@
    "4.5.1 Atomic number",
    "3.2.2 Atomic mass",
    "4.4 Valency"
-  ]
+  ],
+  "set": "tuning"
  },
  "the French Revolution": {
   "expected": "not_covered",
   "declined": true,
-  "sections": []
+  "sections": [],
+  "set": "tuning"
  },
  "Shakespeare's sonnets": {
+  "expected": "not_covered",
+  "declined": true,
+  "sections": [],
+  "set": "tuning"
+ },
+ "sublimation": {
+  "set": "held_out",
+  "expected": "covered",
+  "declined": false,
+  "sections": [
+   "1.4.1 Effect of change of temperature",
+   "1.5.2 How does evaporation cause cooling?"
+  ]
+ },
+ "stomata": {
+  "set": "held_out",
+  "expected": "covered",
+  "declined": false,
+  "sections": [
+   "6.2.2 Permanent tissue",
+   "6.2.2 Permanent tissue"
+  ]
+ },
+ "isobars": {
+  "set": "held_out",
+  "expected": "covered",
+  "declined": false,
+  "sections": [
+   "4.6.1 Isobars",
+   "4.6.1 Isobars"
+  ]
+ },
+ "lysosomes": {
+  "set": "held_out",
+  "expected": "covered",
+  "declined": false,
+  "sections": [
+   "5.2.5 Cell organelles",
+   "5.2.5 Cell organelles",
+   "5.2.5 Cell organelles"
+  ]
+ },
+ "uses of ultrasound": {
+  "set": "held_out",
+  "expected": "covered",
+  "declined": false,
+  "sections": [
+   "11.5 Applications of Ultrasound",
+   "11.5 Applications of Ultrasound",
+   "11.5 Applications of Ultrasound",
+   "11.5 Applications of Ultrasound",
+   "11.5 Applications of Ultrasound"
+  ]
+ },
+ "valency": {
+  "set": "held_out",
+  "expected": "covered",
+  "declined": false,
+  "sections": [
+   "4.4 Valency",
+   "3.4 Writing Chemical Formulae",
+   "4.4 Valency",
+   "4.4 Valency",
+   "4.6.1 Isobars",
+   "3.4 Writing Chemical Formulae",
+   "3.4.1 Formulae of simple compounds"
+  ]
+ },
+ "weed control": {
+  "set": "held_out",
+  "expected": "covered",
+  "declined": false,
+  "sections": [
+   "12.1.3 Crop protection management",
+   "12.1.3 Crop protection management",
+   "12.1.2 Crop production management"
+  ]
+ },
+ "cardiac muscle": {
+  "set": "held_out",
+  "expected": "covered",
+  "declined": false,
+  "sections": [
+   "6.3.3 Muscular tissue",
+   "6.3.3 Muscular tissue",
+   "6.3.4 Nervous tissue",
+   "6.3.4 Nervous tissue"
+  ]
+ },
+ "plastids": {
+  "set": "held_out",
+  "expected": "covered",
+  "declined": false,
+  "sections": [
+   "5.2.5 Cell organelles",
+   "5.2.5 Cell organelles",
+   "5.2.5 Cell organelles",
+   "5.2.3 Nucleus",
+   "5.2.5 Cell organelles",
+   "5.2.2 Cell wall"
+  ]
+ },
+ "bee-keeping": {
+  "set": "held_out",
+  "expected": "covered",
+  "declined": false,
+  "sections": [
+   "12.2.4 Bee-keeping",
+   "Introduction"
+  ]
+ },
+ "momentum": {
+  "set": "held_out",
+  "expected": "covered",
+  "declined": false,
+  "sections": [
+   "8.4 Second Law of Motion",
+   "8.5 Third Law of Motion",
+   "8.4 Second Law of Motion",
+   "8.4.1 Mathematical formulation of second law of motion",
+   "8.4.1 Mathematical formulation of second law of motion",
+   "8.4.1 Mathematical formulation of second law of motion",
+   "8.4.1 Mathematical formulation of second law of motion"
+  ]
+ },
+ "power and the watt": {
+  "set": "held_out",
+  "expected": "covered",
+  "declined": false,
+  "sections": [
+   "10.3 Rate of Doing Work",
+   "10.3 Rate of Doing Work",
+   "10.3 Rate of Doing Work"
+  ]
+ },
+ "how vaccines work": {
+  "set": "held_out",
+  "expected": "not_covered",
+  "declined": false,
+  "sections": [
+   "12.2.1 Cattle farming",
+   "12.2.2 Poultry farming"
+  ]
+ },
+ "hormones and glands": {
+  "set": "held_out",
+  "expected": "not_covered",
+  "declined": false,
+  "sections": [
+   "6.3.2 Connective tissue",
+   "6.3.1 Epithelial tissue",
+   "5.2.5 Cell organelles",
+   "Introduction"
+  ]
+ },
+ "the ozone layer": {
+  "set": "held_out",
+  "expected": "not_covered",
+  "declined": false,
+  "sections": [
+   "3.3.1 Molecules of elements"
+  ]
+ },
+ "the planets of the solar system": {
+  "set": "held_out",
+  "expected": "not_covered",
+  "declined": false,
+  "sections": [
+   "9.1 Gravitation",
+   "8.2 First Law of Motion",
+   "Introduction",
+   "9.1.2 Importance of the universal law of gravitation"
+  ]
+ },
+ "magnets and magnetic fields": {
+  "set": "held_out",
+  "expected": "not_covered",
+  "declined": false,
+  "sections": [
+   "2.4.2 Compounds",
+   "2.4.2 Compounds"
+  ]
+ },
+ "how cancer develops": {
+  "set": "held_out",
+  "expected": "not_covered",
+  "declined": true,
+  "sections": []
+ },
+ "the steps of photosynthesis": {
+  "set": "held_out",
+  "expected": "not_covered",
+  "declined": false,
+  "sections": [
+   "5.2.5 Cell organelles",
+   "5.2.5 Cell organelles",
+   "12.1 Improvement in Crop Yields",
+   "5.2.3 Nucleus"
+  ]
+ },
+ "reactions of acids and bases": {
+  "set": "held_out",
+  "expected": "not_covered",
+  "declined": true,
+  "sections": []
+ },
+ "the chambers of the human heart": {
+  "set": "held_out",
+  "expected": "not_covered",
+  "declined": true,
+  "sections": []
+ },
+ "electric circuits": {
+  "set": "held_out",
+  "expected": "not_covered",
+  "declined": true,
+  "sections": []
+ },
+ "how kidneys make urine": {
+  "set": "held_out",
+  "expected": "not_covered",
+  "declined": true,
+  "sections": []
+ },
+ "climate change": {
+  "set": "held_out",
   "expected": "not_covered",
   "declined": true,
   "sections": []

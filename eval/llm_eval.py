@@ -116,24 +116,27 @@ def context(pipeline: QuizPipeline, llm, fresh: bool) -> None:
 def decline(pipeline: QuizPipeline, llm, fresh: bool) -> None:
     """Does it write quizzes on covered topics and decline the rest? Runs up to the grading step."""
     store = Store("decline", fresh)
-    topics = json.loads((HERE / "topics.json").read_text(encoding="utf-8"))
-    for expected, names in topics.items():
-        for topic in names:
-            if topic in store.rows:
-                continue
-            request = QuizRequest(topic=topic)
-            state = {"request": request, "trace": [], "questions": [], "searches": 0, "rounds": 0}
-            state |= pipeline._route(state)
-            step = "expand_step"
-            while step == "expand_step":
-                for node in (pipeline._expand, pipeline._retrieve, pipeline._grade):
-                    state |= node(state)
-                step = pipeline._after_grade(state)
-            store.add(topic, {
-                "expected": expected, "declined": bool(state.get("message")),
-                "sections": [p.metadata["section"] for p in state["passages"]],
-            })
-            print("decline", topic, store.rows[topic]["declined"], flush=True)
+    sets = json.loads((HERE / "topics.json").read_text(encoding="utf-8"))
+    topics = [
+        (part, expected, topic)
+        for part, groups in sets.items() for expected, names in groups.items() for topic in names
+    ]
+    for part, expected, topic in topics:
+        if topic in store.rows:
+            continue
+        request = QuizRequest(topic=topic)
+        state = {"request": request, "trace": [], "questions": [], "searches": 0, "rounds": 0}
+        state |= pipeline._route(state)
+        step = "expand_step"
+        while step == "expand_step":
+            for node in (pipeline._expand, pipeline._retrieve, pipeline._grade):
+                state |= node(state)
+            step = pipeline._after_grade(state)
+        store.add(topic, {
+            "set": part, "expected": expected, "declined": bool(state.get("message")),
+            "sections": [p.metadata["section"] for p in state["passages"]],
+        })
+        print("decline", topic, store.rows[topic]["declined"], flush=True)
 
 
 def quizzes(pipeline: QuizPipeline, llm, fresh: bool) -> None:

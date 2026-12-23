@@ -230,7 +230,7 @@ class QuizPipeline:
         grade = self._ask(
             prompts.GRADE, PassageGrade, topic=state["topic"], passages=_render(state["passages"])
         )
-        chosen = set(grade.relevant_ids)
+        chosen = set(grade.relevant_ids) if grade.topic_is_taught else set()
         kept = [p for key, p in labelled.items() if key in chosen]
         update: State = {
             "passages": kept,

@@ -24,7 +24,7 @@ def rate(hits: int, total: int) -> str:
 
 
 def main() -> None:
-    retrieval, context, decline = load("retrieval"), load("context"), load("decline")
+    retrieval, context = load("retrieval"), load("context")
     quizzes, planted, run = load("quizzes"), load("planted"), load("run")
     review = load("review")
     out = [
@@ -55,16 +55,26 @@ def main() -> None:
     out += ["", f"Only the new set-up answers {len(full['new'] - full['original'])} questions in full; "
                 f"only the original answers {len(full['original'] - full['new'])}."]
 
-    def group(name):
-        return {k: v for k, v in decline.items() if v["expected"] == name}
-
-    covered, missing = group("covered"), group("not_covered")
-    out += ["", "## 3. Declining topics the book does not cover", "", "| | Right decision |", "|---|---|",
-            f"| Covered topics: writes a quiz | {rate(sum(not v['declined'] for v in covered.values()), len(covered))} |",
-            f"| Topics not in the book: declines | {rate(sum(v['declined'] for v in missing.values()), len(missing))} |"]
-    wrong = [k for k, v in decline.items() if v["declined"] != (v["expected"] == "not_covered")]
-    if wrong:
-        out += ["", "Wrong decisions: " + "; ".join(wrong) + "."]
+    out += ["", "## 3. Declining topics the book does not cover", ""]
+    compare = load("decline_compare")
+    if compare:
+        out += [f"Old and new grading prompts, given the same searches. Model: `{compare['model']}`.", "",
+                "The first set showed the problem; the held-out set was written before the fix and not "
+                "used to shape it.", "",
+                "| Topics | Grading | Writes a quiz when it should | Declines when it should |",
+                "|---|---|---|---|"]
+        for part, label in (("tuning", "First set"), ("held_out", "Held-out set")):
+            for version, name in (("old", "Before"), ("new", "Now")):
+                rows = [r for r in compare["topics"].values() if r["set"] == part]
+                cells = []
+                for expected in ("covered", "not_covered"):
+                    marks = [r[f"{version}_declined"] == (expected == "not_covered")
+                             for r in rows if r["expected"] == expected]
+                    cells.append(rate(sum(marks), len(marks)))
+                out.append(f"| {label} | {name} | {cells[0]} | {cells[1]} |")
+        wrong = [k for k, r in compare["topics"].items()
+                 if r["new_declined"] != (r["expected"] == "not_covered")]
+        out += ["", "Still wrong: " + ("; ".join(wrong) if wrong else "none") + "."]
 
     questions = [q for quiz in quizzes.values() for q in quiz["questions"]]
     text = [q for q in questions if q["type"] != "diagram"]
