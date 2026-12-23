@@ -1,0 +1,341 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "topics": {
+  "why evaporation cools things": {
+   "set": "tuning",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "Evaporation causes cooling because particles at the liquid's surface absorb energy from their surroundings or a body surface to transition into a gaseous state, thereby reducing the thermal energy of the environment.",
+   "new_declined": false
+  },
+  "the Tyndall effect": {
+   "set": "tuning",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "The Tyndall effect is the phenomenon where colloidal particles scatter a beam of light, making the path of the light visible. This occurs in colloidal solutions because the particles are large enough to interact with and scatter light, even though they remain stable and do not settle.",
+   "new_declined": false
+  },
+  "conservation of mass in reactions": {
+   "set": "tuning",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "The law of conservation of mass states that mass is neither created nor destroyed during a chemical reaction, meaning the total mass of the reactants must equal the total mass of the products.",
+   "new_declined": false
+  },
+  "Bohr's model of the atom": {
+   "set": "tuning",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "Bohr's model of the atom proposed that electrons revolve in discrete, non-radiating orbits called energy levels, represented by letters K, L, M, N or numbers n=1, 2, 3, 4. This model provided a more stable explanation for atomic structure by suggesting electrons are distributed in shells with discrete energy around the nucleus.",
+   "new_declined": false
+  },
+  "osmosis": {
+   "set": "tuning",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "Osmosis is defined as the net diffusion of water across a selectively permeable membrane, governed by the concentration of solutes in the surrounding medium. It causes water to move into or out of cells, determining whether a cell swells, stays the same size, or shrinks based on whether the solution is hypotonic, isotonic, or hypertonic.",
+   "new_declined": false
+  },
+  "xylem and phloem": {
+   "set": "tuning",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "Xylem and phloem are complex permanent plant tissues that function as conducting tissues within vascular bundles. Xylem is responsible for transporting water and minerals vertically through the plant using tracheids, vessels, parenchyma, and fibers, while phloem transports food from leaves to other plant parts using sieve cells, sieve tubes, companion cells, fibers, and parenchyma.",
+   "new_declined": false
+  },
+  "acceleration": {
+   "set": "tuning",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "Acceleration is defined as the change in velocity of an object per unit time, measured in m s-2. It can be uniform or non-uniform, positive or negative depending on its direction relative to velocity, and is involved in any change in velocity.",
+   "new_declined": false
+  },
+  "inertia": {
+   "set": "tuning",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "Inertia is defined as the natural tendency of an object to resist a change in its state of rest or uniform motion, with mass serving as its quantitative measure.",
+   "new_declined": false
+  },
+  "buoyancy": {
+   "set": "tuning",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "Buoyancy is the upward force exerted by a fluid on an object immersed in it. The magnitude of this buoyant force depends on the density of the fluid and whether the object's density is greater or less than the fluid's density determines if it sinks or floats.",
+   "new_declined": false
+  },
+  "kinetic energy": {
+   "set": "tuning",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "Kinetic energy is defined as the energy possessed by an object due to its motion, and its magnitude is expressed by the formula Ek = 1/2 mv^2.",
+   "new_declined": false
+  },
+  "echoes": {
+   "set": "tuning",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "An echo is the sound heard after it has been reflected by a distant surface, such as a wall or cliff. To be heard distinctly, the reflected sound must reach the listener at least 0.1 seconds after the original sound, which requires a minimum distance between the source and the obstacle.",
+   "new_declined": false
+  },
+  "crop rotation": {
+   "set": "tuning",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "Crop rotation is the practice of growing different crops on a piece of land in a pre-planned succession. It depends on factors like moisture and irrigation availability, and it helps in weed control and nutrient management.",
+   "new_declined": false
+  },
+  "Ohm's law": {
+   "set": "tuning",
+   "expected": "not_covered",
+   "why": "None of the provided passages contain information or explanations regarding Ohm's law.",
+   "new_declined": true,
+   "old_declined": true
+  },
+  "refraction of light through lenses": {
+   "set": "tuning",
+   "expected": "not_covered",
+   "why": "None of the provided passages offer an explanation or description of how light refracts through lenses.",
+   "new_declined": true,
+   "old_declined": true
+  },
+  "the human digestive system": {
+   "set": "tuning",
+   "expected": "not_covered",
+   "old_declined": false,
+   "why": "The provided passages do not teach about the human digestive system, although it is briefly mentioned as an example of a bodily function in one passage.",
+   "new_declined": true
+  },
+  "the pH scale": {
+   "set": "tuning",
+   "expected": "not_covered",
+   "why": "The provided passages do not contain any information about the pH scale.",
+   "new_declined": true,
+   "old_declined": true
+  },
+  "DNA replication": {
+   "set": "tuning",
+   "expected": "not_covered",
+   "old_declined": false,
+   "why": "The provided passages do not explain the process of DNA replication; they only mention that DNA contains genetic information and that certain organelles contain their own DNA.",
+   "new_declined": true
+  },
+  "the photoelectric effect": {
+   "set": "tuning",
+   "expected": "not_covered",
+   "old_declined": false,
+   "why": "The provided passages do not define or explain the photoelectric effect; they only mention that the effect was discovered and later explained by Albert Einstein.",
+   "new_declined": true
+  },
+  "plate tectonics": {
+   "set": "tuning",
+   "expected": "not_covered",
+   "why": "None of the provided passages contain information or explanations regarding plate tectonics.",
+   "new_declined": true,
+   "old_declined": true
+  },
+  "Mendel's laws of inheritance": {
+   "set": "tuning",
+   "expected": "not_covered",
+   "why": "None of the provided passages describe or explain Mendel's laws of inheritance. The passages cover topics such as cell structure, laws of chemical combination, universal gravitation, and buoyancy.",
+   "new_declined": true,
+   "old_declined": true
+  },
+  "nuclear fission": {
+   "set": "tuning",
+   "expected": "not_covered",
+   "old_declined": false,
+   "why": "The provided passages do not define, explain, or describe the process of nuclear fission.",
+   "new_declined": true
+  },
+  "the periodic table": {
+   "set": "tuning",
+   "expected": "not_covered",
+   "old_declined": false,
+   "why": "The provided passages do not define or explain the periodic table itself, though they provide information about atomic properties, elemental symbols, and the structure of individual elements.",
+   "new_declined": true
+  },
+  "the French Revolution": {
+   "set": "tuning",
+   "expected": "not_covered",
+   "why": "The provided passages do not contain any information about the French Revolution.",
+   "new_declined": true,
+   "old_declined": true
+  },
+  "Shakespeare's sonnets": {
+   "set": "tuning",
+   "expected": "not_covered",
+   "why": "The provided passages do not contain any information about William Shakespeare or his sonnets.",
+   "new_declined": true,
+   "old_declined": true
+  },
+  "sublimation": {
+   "set": "held_out",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "Sublimation is defined as the process where a substance changes directly from a solid state to a gaseous state without passing through the liquid state.",
+   "new_declined": false
+  },
+  "stomata": {
+   "set": "held_out",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "Stomata are defined as small pores in the plant epidermis that are enclosed by two kidney-shaped guard cells and are necessary for gas exchange and transpiration.",
+   "new_declined": false
+  },
+  "isobars": {
+   "set": "held_out",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "Isobars are defined as atoms of different elements that possess different atomic numbers but share the same mass number.",
+   "new_declined": false
+  },
+  "lysosomes": {
+   "set": "held_out",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "Lysosomes are membrane-bound organelles containing digestive enzymes that act as the cell's waste disposal system by breaking down foreign materials and worn-out organelles. Due to their ability to digest the cell itself if damaged, they are also referred to as suicide bags.",
+   "new_declined": false
+  },
+  "uses of ultrasound": {
+   "set": "held_out",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "Ultrasound is used in industrial applications for cleaning hard-to-reach components and detecting flaws in metal structures, and in medical applications for imaging organs through techniques like echocardiography and ultrasonography, as well as breaking down kidney stones.",
+   "new_declined": false
+  },
+  "valency": {
+   "set": "held_out",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "Valency is defined as the combining capacity of an atom, representing its tendency to react by sharing, gaining, or losing electrons to achieve a stable octet in its outermost shell. It can be calculated based on the number of valence electrons and is used to determine how atoms combine to form chemical compounds.",
+   "new_declined": false
+  },
+  "weed control": {
+   "set": "held_out",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "Weed control involves various methods to manage unwanted plants in cultivated fields, including mechanical removal, the use of chemical herbicides, and preventive practices like proper seed bed preparation, intercropping, and crop rotation.",
+   "new_declined": false
+  },
+  "cardiac muscle": {
+   "set": "held_out",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "Cardiac muscle is an involuntary muscle found in the heart, characterized by cylindrical, branched, and uninucleate cells that exhibit rhythmic contraction and relaxation throughout life.",
+   "new_declined": false
+  },
+  "plastids": {
+   "set": "held_out",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "Plastids are organelles found only in plant cells, classified into chromoplasts (which include chloroplasts for photosynthesis) and leucoplasts (used for storage). They possess their own DNA and ribosomes, similar to mitochondria.",
+   "new_declined": false
+  },
+  "bee-keeping": {
+   "set": "held_out",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "Bee-keeping is an agricultural enterprise used as an additional source of income, involving the use of specific bee varieties for honey production and the establishment of apiaries to manage them.",
+   "new_declined": false
+  },
+  "momentum": {
+   "set": "held_out",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "Momentum is defined as the product of an object's mass and its velocity, represented by the formula p = mv, and it possesses both magnitude and direction.",
+   "new_declined": false
+  },
+  "power and the watt": {
+   "set": "held_out",
+   "expected": "covered",
+   "old_declined": false,
+   "why": "Power is defined as the rate at which work is done or energy is transferred, and its SI unit is the watt (W), where 1 watt equals 1 joule per second.",
+   "new_declined": false
+  },
+  "how vaccines work": {
+   "set": "held_out",
+   "expected": "not_covered",
+   "old_declined": false,
+   "why": "The provided passages do not explain how vaccines function; they only mention that vaccinations are given to prevent infectious diseases in animals.",
+   "new_declined": true
+  },
+  "hormones and glands": {
+   "set": "held_out",
+   "expected": "not_covered",
+   "old_declined": false,
+   "why": "The passages explain that glandular epithelium is a type of tissue formed when epithelial cells fold inward to secrete substances, and that salivary glands utilize cuboidal epithelial cells.",
+   "new_declined": false
+  },
+  "the ozone layer": {
+   "set": "held_out",
+   "expected": "not_covered",
+   "old_declined": false,
+   "why": "The passages explain that ozone is a molecule made of three oxygen atoms bonded together (O3), as opposed to the more common diatomic oxygen molecule (O2).",
+   "new_declined": false
+  },
+  "the planets of the solar system": {
+   "set": "held_out",
+   "expected": "not_covered",
+   "old_declined": false,
+   "why": "The solar system contains multiple planets that orbit around the Sun, a motion influenced by the gravitational force between them.",
+   "new_declined": false
+  },
+  "magnets and magnetic fields": {
+   "set": "held_out",
+   "expected": "not_covered",
+   "old_declined": false,
+   "why": "The provided passages mention the use of magnets for testing the magnetic properties of materials, but they do not define or explain the physical principles of magnets and magnetic fields.",
+   "new_declined": true
+  },
+  "how cancer develops": {
+   "set": "held_out",
+   "expected": "not_covered",
+   "old_declined": false,
+   "why": "The provided passages do not explain the mechanisms of how cancer develops, such as uncontrolled cell division or mutations.",
+   "new_declined": true
+  },
+  "the steps of photosynthesis": {
+   "set": "held_out",
+   "expected": "not_covered",
+   "old_declined": false,
+   "why": "The provided passages describe photosynthesis as a process where plants use sunlight to manufacture their food, involving organelles called chloroplasts which contain the pigment chlorophyll.",
+   "new_declined": false
+  },
+  "reactions of acids and bases": {
+   "set": "held_out",
+   "expected": "not_covered",
+   "old_declined": false,
+   "why": "The provided passages do not define or explain the reactions of acids and bases. While some passages mention chemical reactions in general or list specific chemicals like sulphuric or hydrochloric acid in experimental contexts, they do not teach the topic of acid-base reactions themselves.",
+   "new_declined": true
+  },
+  "the chambers of the human heart": {
+   "set": "held_out",
+   "expected": "not_covered",
+   "old_declined": false,
+   "why": "The provided passages mention that the heart is composed of specialized muscular tissue known as cardiac muscle, which exhibits rhythmic contraction and relaxation throughout life, but they do not describe the specific chambers of the human heart.",
+   "new_declined": true
+  },
+  "electric circuits": {
+   "set": "held_out",
+   "expected": "not_covered",
+   "old_declined": false,
+   "why": "The provided passages mention the existence of electric meters and electrical energy consumption, but do not provide a definition, explanation, or description of what an electric circuit is.",
+   "new_declined": true
+  },
+  "how kidneys make urine": {
+   "set": "held_out",
+   "expected": "not_covered",
+   "old_declined": false,
+   "why": "The provided passages do not explain the process by which kidneys make urine. While one passage mentions that kidney stones are flushed out with urine, no explanation of the formation process is given.",
+   "new_declined": true
+  },
+  "climate change": {
+   "set": "held_out",
+   "expected": "not_covered",
+   "old_declined": false,
+   "why": "The provided passages do not teach about climate change. While one passage mentions that India has a varied climate, it does not explain, define, or describe the phenomenon of climate change.",
+   "new_declined": true
+  }
+ }
+}
