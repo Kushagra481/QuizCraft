@@ -30,12 +30,20 @@ Only the new set-up answers 8 questions in full; only the original answers 5.
 
 ## 3. Declining topics the book does not cover
 
-| | Right decision |
-|---|---|
-| Covered topics: writes a quiz | **100%** (12 of 12; 76% to 100%) |
-| Topics not in the book: declines | **58%** (7 of 12; 32% to 81%) |
+Old and new grading prompts, given the same searches. Model: `gemini-3.1-flash-lite`.
 
-Wrong decisions: the human digestive system; DNA replication; the photoelectric effect; nuclear fission; the periodic table.
+The first set showed the problem; the held-out set was written before the fix and not used to shape it.
+
+| Topics | Grading | Writes a quiz when it should | Declines when it should |
+|---|---|---|---|
+| First set | Before | **100%** (12 of 12; 76% to 100%) | **58%** (7 of 12; 32% to 81%) |
+| First set | Now | **100%** (12 of 12; 76% to 100%) | **100%** (12 of 12; 76% to 100%) |
+| Held-out set | Before | **100%** (12 of 12; 76% to 100%) | **0%** (0 of 12; 0% to 24%) |
+| Held-out set | Now | **100%** (12 of 12; 76% to 100%) | **67%** (8 of 12; 39% to 86%) |
+
+Still wrong: hormones and glands; the ozone layer; the planets of the solar system; the steps of photosynthesis.
+
+Not yet measured on the app's default models. Their scores in `results/decline.json` are from before the change.
 
 ## 4. Quiz quality
 
@@ -74,6 +82,6 @@ Chapter 8: the checker accepted the swapped-in answer “Stopping a motorcar wit
 ## What to take from this
 
 - **Strong:** finding passages for ordinary questions, citing real quotes, and catching swapped answers.
-- **Weak:** topics the book only mentions in passing. The app writes a quiz on nearby material instead of declining.
+- **Better, not solved:** topics the book only mentions in passing. The app now declines most of them, but one or two related facts can still be enough to get a quiz.
 - **Not proven:** the gain on textbook exercises in part 2 is small and the ranges overlap. Many exercises ask for reasoning that no single passage states.
 - These are small samples from one book, and one run each.

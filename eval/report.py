@@ -74,7 +74,9 @@ def main() -> None:
                 out.append(f"| {label} | {name} | {cells[0]} | {cells[1]} |")
         wrong = [k for k, r in compare["topics"].items()
                  if r["new_declined"] != (r["expected"] == "not_covered")]
-        out += ["", "Still wrong: " + ("; ".join(wrong) if wrong else "none") + "."]
+        out += ["", "Still wrong: " + ("; ".join(wrong) if wrong else "none") + ".", "",
+                "Not yet measured on the app's default models. Their scores in "
+                "`results/decline.json` are from before the change."]
 
     questions = [q for quiz in quizzes.values() for q in quiz["questions"]]
     text = [q for q in questions if q["type"] != "diagram"]
@@ -121,8 +123,8 @@ def main() -> None:
     out += ["", "## What to take from this", "",
             "- **Strong:** finding passages for ordinary questions, citing real quotes, and catching "
             "swapped answers.",
-            "- **Weak:** topics the book only mentions in passing. The app writes a quiz on nearby "
-            "material instead of declining.",
+            "- **Better, not solved:** topics the book only mentions in passing. The app now declines "
+            "most of them, but one or two related facts can still be enough to get a quiz.",
             "- **Not proven:** the gain on textbook exercises in part 2 is small and the ranges overlap. "
             "Many exercises ask for reasoning that no single passage states.",
             "- These are small samples from one book, and one run each."]
