@@ -3,7 +3,7 @@ import threading
 from contextlib import asynccontextmanager
 from pathlib import PurePath
 
-from fastapi import FastAPI, HTTPException, UploadFile
+from fastapi import FastAPI, HTTPException, Response, UploadFile
 
 from backend import config
 from backend.graph import QuizPipeline
@@ -38,6 +38,13 @@ def health() -> dict:
 @app.get("/documents")
 def documents() -> list[DocumentInfo]:
     return app.state.library.documents
+
+
+@app.get("/figures/{figure_id}")
+def figure(figure_id: str) -> Response:
+    if found := app.state.library.figures.get(figure_id):
+        return Response(found.image, media_type="image/jpeg")
+    raise HTTPException(404, "No such figure.")
 
 
 # Plain `def` endpoints run in a worker thread, so slow work does not block the server.

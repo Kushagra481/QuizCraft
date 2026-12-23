@@ -9,6 +9,8 @@ from langchain_core.documents import Document
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 from backend import config
+from backend.figures import Figure, page_figures
+from backend.layout import read_layout
 
 TOC_LINE = re.compile(r"^Chapter\s+(\d{1,2})\s+(.+?)\s+(\d{1,4})$", re.I)
 TOC_END = re.compile(r"^(?:answers|appendix|index|glossary)\b.*?(\d{1,4})", re.I)
@@ -29,6 +31,7 @@ class ParsedDocument:
     chapters: dict[int, str]
     parents: list[Document] = field(default_factory=list)
     children: list[Document] = field(default_factory=list)
+    figures: list[Figure] = field(default_factory=list)
 
 
 def _page_lines(page) -> list[str]:
@@ -37,49 +40,18 @@ def _page_lines(page) -> list[str]:
     PDF content streams store text in drawing order. In two-column textbooks the
     right column is often drawn first, so lines are regrouped by position.
     """
-    textpage = page.get_textpage()
-    count = textpage.count_chars()
-    text = textpage.get_text_range() if count else ""
-    plain = [line.strip() for line in text.splitlines() if line.strip()]
-    if len(text) != count:  # indices would not line up with character boxes
-        return plain
-
-    lines, start = [], 0
-    for raw in text.splitlines(keepends=True):
-        boxes = [
-            textpage.get_charbox(start + i) for i, ch in enumerate(raw) if not ch.isspace()
-        ]
-        start += len(raw)
-        if boxes:
-            left, right = min(b[0] for b in boxes), max(b[2] for b in boxes)
-            middle_y = (min(b[1] for b in boxes) + max(b[3] for b in boxes)) / 2
-            lines.append((left, right, middle_y, raw.strip()))
-
-    # The gutter is the x that the fewest lines cross. It is not always the page
-    # centre: books mirror their margins on odd and even pages.
-    width = page.get_width()
-    candidates = [width * n / 200 for n in range(80, 121)]
-    crossings = [sum(line[0] < x < line[1] for line in lines) for x in candidates]
-    best = [x for x, n in zip(candidates, crossings) if n == min(crossings)]
-    gutter = best[len(best) // 2]
-
-    lines = [
-        ("L" if right <= gutter else "R" if left >= gutter else "F", y, line)
-        for left, right, y, line in lines
-    ]
-    sides = Counter(side for side, _, _ in lines)
-    if min(sides["L"], sides["R"]) < 5 or sides["F"] > 0.25 * len(lines):
-        return plain
+    layout = read_layout(page)
+    if not layout.two_columns:
+        return layout.plain
 
     # Full-width lines cut the page into bands; read each band left, then right.
-    cuts = sorted((y for side, y, _ in lines if side == "F"), reverse=True)
+    cuts = [line.middle for line in layout.lines if layout.side(line) == "F"]
 
     def key(line):
-        side, y, _ = line
-        band = sum(1 for cut in cuts if cut > y)
-        return band, {"L": 0, "R": 1, "F": 2}[side]
+        band = sum(1 for cut in cuts if cut > line.middle)
+        return band, {"L": 0, "R": 1, "F": 2}[layout.side(line)]
 
-    return [text for _, _, text in sorted(lines, key=key)]
+    return [line.text for line in sorted(layout.lines, key=key)]
 
 
 def _clean(line: str) -> str:
@@ -164,6 +136,7 @@ def parse_pdf(data: bytes, name: str) -> ParsedDocument:
             [line for line in map(_clean, _dehyphenate(_page_lines(page)).splitlines()) if line]
             for page in pdf
         ]
+        drawings = [page_figures(page) for page in pdf]
     finally:
         pdf.close()
 
@@ -220,9 +193,39 @@ def parse_pdf(data: bytes, name: str) -> ParsedDocument:
 
     parsed = ParsedDocument(doc_id, name, len(pages), {n: t for n, (t, _) in toc.items()})
     _chunk(parsed, sections)
+    for index, found in enumerate(drawings):
+        for label, caption, image in found:
+            _add_figure(parsed, label, caption, image, printed_pages[index], index + 1)
     if not parsed.children:
         raise IngestError("No usable text was found in this PDF.")
     return parsed
+
+
+def _add_figure(
+    parsed: ParsedDocument, label: str, caption: str, image: bytes, page: int, pdf_page: int
+) -> None:
+    """Link a figure to the passages that discuss it, and make its caption searchable."""
+    if any(f.label == label and f.caption == caption for f in parsed.figures):
+        return  # the PDF repeats a page
+    mention = re.compile(rf"Fig(?:ure|s)?\.?\s*{re.escape(label)}(?!\d)", re.I)
+    linked = [p for p in parsed.parents if mention.search(p.page_content)]
+    linked = linked or [p for p in parsed.parents if p.metadata["pdf_page"] == pdf_page]
+    if not linked:
+        return  # front matter or exercises: nothing explains it
+    # The passage nearest to the drawing explains it best.
+    linked.sort(key=lambda p: abs(p.metadata["pdf_page"] - pdf_page))
+    meta = linked[0].metadata
+    figure = Figure(
+        f"{parsed.doc_id}-f{len(parsed.figures)}", parsed.doc_id, label, caption,
+        meta["chapter"], page, [p.metadata["parent_id"] for p in linked[:3]], image,
+    )
+    parsed.figures.append(figure)
+    if caption:
+        trail = " > ".join(filter(None, [meta["chapter_title"] or parsed.name, meta["section"]]))
+        parsed.children.append(Document(
+            f"{trail}\nDiagram: {caption}",
+            metadata={**meta, "chunk_id": figure.figure_id},
+        ))
 
 
 def _chunk(parsed: ParsedDocument, sections: list[dict]) -> None:

@@ -1,6 +1,6 @@
 # QuizCraft
 
-Turns a textbook PDF into a quiz. Every question cites the page it came from, and its answer is
+Turns a textbook PDF into a quiz, including questions about its diagrams. Every question cites the page it came from, and its answer is
 checked before you see it. The NCERT Class 9 Science book is already indexed.
 
 ## Run it
@@ -31,10 +31,13 @@ topic ─► route ─► expand query ─► hybrid search ─► rerank ─►
 | Hybrid search | BM25 and embeddings, merged with LangChain's `EnsembleRetriever` | `backend/retrieval.py` |
 | Rerank | A cross-encoder reorders the best candidates | `backend/retrieval.py` |
 | Corrective RAG | Drops irrelevant passages, rewrites the search once, then declines instead of inventing | `backend/graph.py` |
+| Diagrams | Finds each captioned figure, crops it, and asks questions that need the picture. A second model call must solve them from the image | `backend/figures.py`, `backend/graph.py` |
 | Verify | Checks each quote against the page, then a second model call solves the question without seeing the key. Mismatches are thrown away and rewritten | `backend/graph.py` |
 
 The flow is a LangGraph state machine. Search runs locally; only the writing and checking steps use
-Gemini, about four calls per quiz. If the main model is overloaded, a lighter one takes over.
+Gemini, about four calls per quiz. Diagram questions add two or more.
+If the main model is overloaded or out of quota, a lighter one takes over. Google's free tier currently
+allows about 20 requests a day on the main model, so a busy free app will mostly use the lighter one.
 
 ## Retrieval benchmark
 
@@ -48,7 +51,7 @@ the answer was returned.
 | New chunks, hybrid | 82% | 89% | 100% |
 | **New chunks, hybrid and reranker** | **82%** | **97%** | **100%** |
 
-The new top 3 is also half as long: about 710 words, down from 1,490. The questions were written
+The new top 3 is also half as long: about 708 words, down from 1,490. The questions were written
 while building this, so treat the scores as a guide and not as an independent test.
 
 Run it yourself, with no API key: `python -m eval.retrieval_eval`
@@ -78,7 +81,7 @@ docker run -p 8501:8501 -e GOOGLE_API_KEY=your-key quizcraft
 uvicorn backend.api:app --port 8000
 ```
 
-`POST /quiz`, `POST /ingest/upload`, `GET /documents` and `GET /health`. Interactive docs are at `/docs`.
+`POST /quiz`, `POST /ingest/upload`, `GET /documents`, `GET /figures/{id}` and `GET /health`. Interactive docs are at `/docs`.
 The API has no login, and uploads are shared by all callers, so do not expose it publicly as it is.
 
 ## Development
@@ -89,4 +92,5 @@ python -m pytest
 python -m backend.build_index data/sci_9.pdf   # after changing how PDFs are chunked
 ```
 
-Scanned PDFs need OCR first. Questions about diagrams are not supported.
+Scanned PDFs need OCR first. Diagrams need a caption such as "Fig. 5.5: Animal cell" below them
+to be found.

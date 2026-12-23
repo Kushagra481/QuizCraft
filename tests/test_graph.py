@@ -54,6 +54,7 @@ def test_uncovered_topic_is_declined_after_one_rewrite(library, embedder):
     {"quote": "Dry ice was invented in Paris in 1835 by a chemist."},
     {"options": ["Dry ice", "dry ice", "Steam", "Frost"]},
     {"answer": "Snow"},
+    {"question": "According to the passage, what is dry ice?"},
     {"type": "fill_blank", "question": "No blank here", "options": []},
 ])
 def test_malformed_or_ungrounded_drafts_are_caught(library, change):

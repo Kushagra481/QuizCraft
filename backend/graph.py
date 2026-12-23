@@ -3,25 +3,37 @@
 route -> chapter ---------------------------------> generate -> verify -> done
       -> expand -> retrieve -> grade --(relevant)-----^  ^---------|  (too few survived)
            ^--------------------|  (nothing relevant: rewrite once, then decline)
+
+When diagram questions are wanted, a diagram step (draft, then solve blind) runs before generate.
 """
+import base64
 import random
 import re
 from difflib import SequenceMatcher
 from typing import TypedDict
 
 from langchain_core.documents import Document
+from langchain_core.messages import HumanMessage, SystemMessage
 from langgraph.graph import END, START, StateGraph
 
 from backend import llm as prompts
+from backend.figures import Figure
 from backend.library import Library
 from backend.models import (
-    DraftQuestion, DraftQuiz, PassageGrade, Question, QuizRequest, QuizResponse, SearchQueries,
-    Solutions, Source,
+    DiagramSolutions, DraftDiagramQuestion, DraftDiagramQuiz, DraftQuestion, DraftQuiz,
+    PassageGrade, Question, QuizRequest, QuizResponse, SearchQueries, Solutions, Source,
 )
 from backend.retrieval import HybridSearch
 
 MAX_SEARCHES = 2
 MAX_DRAFTS = 3
+# A writer that argues with itself in the explanation is not sure of the answer.
+DOUBT = re.compile(r"\b(?:wait|hold on|let me|let us (?:re)?check|let's|re-?check|oops)\b", re.I)
+# Material the student never sees.
+HIDDEN = re.compile(
+    r"\b(?:the|these|this) (?:notes|passages?|captions?|text(?:book)?)\b|\bfig(?:ure|\.)?\s*\d", re.I
+)
+DIAGRAM_BATCH = 5  # images per model call
 CHAPTER = re.compile(r"\b(?:chapter|chap|ch|unit|lesson)\.?\s*(\d{1,2})\b", re.I)
 
 
@@ -63,16 +75,36 @@ def structural_problem(draft: DraftQuestion, passages: dict[str, Document]) -> s
         return "cites a passage that does not exist"
     if quote_support(draft.quote, passages[draft.source_id].page_content) < 0.7:
         return "quote is not in the source"
+    if wording := _wording_problem(draft):
+        return wording
     options = [o.strip().lower() for o in draft.options]
     if draft.type == "fill_blank":
         return None if "__" in draft.question and draft.answer.strip() else "malformed blank"
     if draft.type == "true_false" and sorted(options) != ["false", "true"]:
         return "malformed true/false"
-    if draft.type == "mcq" and (len(options) != 4 or len(set(options)) != 4):
-        return "needs four distinct options"
+    if draft.type == "mcq":
+        return _choice_problem(draft.options, draft.answer)
     if draft.answer.strip().lower() not in options:
         return "answer is not one of the options"
     return None
+
+
+def _wording_problem(draft: DraftQuestion | DraftDiagramQuestion) -> str | None:
+    if HIDDEN.search(draft.question):
+        return "refers to something the student cannot see"
+    return "explanation is unsure of itself" if DOUBT.search(draft.explanation) else None
+
+
+def _choice_problem(options: list[str], answer: str) -> str | None:
+    options = [o.strip().lower() for o in options]
+    if len(options) != 4 or len(set(options)) != 4:
+        return "needs four distinct options"
+    return None if answer.strip().lower() in options else "answer is not one of the options"
+
+
+def _picture(figure: Figure) -> dict:
+    data = base64.b64encode(figure.image).decode()
+    return {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{data}"}}
 
 
 def _label(passages: list[Document]) -> dict[str, Document]:
@@ -103,16 +135,17 @@ class QuizPipeline:
 
     def _build(self):
         graph = StateGraph(State)
-        for name in ("route", "chapter", "expand", "retrieve", "grade", "generate", "verify"):
+        for name in ("route", "chapter", "expand", "retrieve", "grade", "diagram", "generate", "verify"):
             graph.add_node(f"{name}_step", getattr(self, f"_{name}"))
         graph.add_edge(START, "route_step")
         graph.add_conditional_edges("route_step", self._after_route,
                                     ["chapter_step", "expand_step", END])
-        graph.add_edge("chapter_step", "generate_step")
+        graph.add_edge("chapter_step", "diagram_step")
         graph.add_edge("expand_step", "retrieve_step")
         graph.add_edge("retrieve_step", "grade_step")
         graph.add_conditional_edges("grade_step", self._after_grade,
-                                    ["generate_step", "expand_step", END])
+                                    ["diagram_step", "expand_step", END])
+        graph.add_conditional_edges("diagram_step", self._after_diagram, ["generate_step", END])
         graph.add_edge("generate_step", "verify_step")
         graph.add_conditional_edges("verify_step", self._after_verify, ["generate_step", END])
         return graph.compile()
@@ -214,7 +247,145 @@ class QuizPipeline:
     def _after_grade(state: State) -> str:
         if state.get("message"):
             return END
-        return "generate_step" if state["passages"] else "expand_step"
+        return "diagram_step" if state["passages"] else "expand_step"
+
+    # --- Diagram questions ---
+
+    def _find_figures(self, state: State) -> list[Figure]:
+        request = state["request"]
+        figures = self.library.select(request.doc_ids, state["chapter"]).figures.values()
+        if not state["topic"] or not state.get("queries"):  # a whole chapter
+            figures = list(figures)
+            random.shuffle(figures)
+            return figures
+        order = {p.metadata["parent_id"]: i for i, p in enumerate(state["passages"])}
+        ranked = [
+            (min(order[p] for p in figure.parent_ids if p in order), figure)
+            for figure in figures if any(p in order for p in figure.parent_ids)
+        ]
+        return [figure for _, figure in sorted(ranked, key=lambda pair: pair[0])]
+
+    def _diagram(self, state: State) -> State:
+        request = state["request"]
+        if "diagram" not in request.question_types:
+            return {}
+        # An equal share for each requested type; text questions fill any gap.
+        share = -(-request.num_questions // len(request.question_types))
+        figures = self._find_figures(state)
+        if not figures:
+            update: State = {"trace": state["trace"] + ["Found no diagrams for this topic"]}
+            if request.question_types == ["diagram"]:
+                update["message"] = (
+                    f"There are no diagrams about “{request.topic}” in your documents. "
+                    "Try a whole chapter or another question type."
+                )
+            return update
+
+        accepted: list[Question] = []
+        drafted = 0
+        batches = [
+            figures[i : i + DIAGRAM_BATCH] for i in range(0, len(figures), DIAGRAM_BATCH)
+        ]
+        # With few diagrams, go round again and ask something different about them.
+        for turn in range(MAX_DRAFTS):
+            if len(accepted) >= share:
+                break
+            batch = batches[turn % len(batches)]
+            drafts = self._draft_diagrams(request, batch, share - len(accepted), accepted)
+            drafted += len(drafts)
+            accepted += self._solve_diagrams(batch, drafts)
+        return {
+            "questions": accepted[:share],
+            "trace": state["trace"] + [
+                f"Found {len(figures)} diagrams; drafted {drafted} questions, "
+                f"{len(accepted)} passed the checks"
+            ],
+        }
+
+    def _notes(self, figure: Figure) -> str:
+        return self.library.parents[figure.parent_ids[0]].page_content
+
+    def _draft_diagrams(
+        self, request: QuizRequest, figures: list[Figure], missing: int, accepted: list[Question]
+    ) -> list[tuple[Figure, DraftDiagramQuestion]]:
+        content: list = []
+        labelled = {f"F{i}": figure for i, figure in enumerate(figures, start=1)}
+        for key, figure in labelled.items():
+            content += [
+                {"type": "text", "text": f"Diagram {key}. Caption: {figure.caption or 'none'}\n"
+                                         f"<notes>\n{self._notes(figure)}\n</notes>"},
+                _picture(figure),
+            ]
+        avoid = "".join(f"\n- {q.question}" for q in accepted)
+        content.append({"type": "text", "text": (
+            f"Topic: {request.topic}\nDifficulty: {request.difficulty}\n"
+            f"Write {missing + 1} questions, using as many different diagrams as you can."
+            + (f"\nDo not repeat these questions:{avoid}" if avoid else "")
+        )})
+        quiz = self.llm.structured(DraftDiagramQuiz).invoke(
+            [SystemMessage(prompts.DIAGRAM_GENERATE), HumanMessage(content)]
+        )
+        seen = [normalize(q.question) for q in accepted]
+        return [
+            (labelled[d.figure_id], d) for d in quiz.questions
+            if d.figure_id in labelled and not _choice_problem(d.options, d.answer)
+            and not _wording_problem(d)
+            and normalize(d.question) not in seen
+        ]
+
+    def _solve_diagrams(
+        self, figures: list[Figure], drafts: list[tuple[Figure, DraftDiagramQuestion]]
+    ) -> list[Question]:
+        if not drafts:
+            return []
+        content: list = []
+        ordered = sorted(drafts, key=lambda pair: figures.index(pair[0]))
+        shown = None
+        for i, (figure, draft) in enumerate(ordered, start=1):
+            if figure is not shown:
+                content += [_picture(figure), {
+                    "type": "text", "text": f"<notes>\n{self._notes(figure)}\n</notes>",
+                }]
+                shown = figure
+            content.append({"type": "text", "text": (
+                f"Question {i} (about the diagram above): {draft.question}\n"
+                f"Options: {' | '.join(draft.options)}"
+            )})
+        solved = self.llm.structured(DiagramSolutions, light=True).invoke(
+            [SystemMessage(prompts.DIAGRAM_SOLVE), HumanMessage(content)]
+        )
+        solutions = {s.number: s for s in solved.solutions}
+        kept = []
+        for i, (figure, draft) in enumerate(ordered, start=1):
+            solution = solutions.get(i)
+            if (
+                solution and solution.answerable and solution.single_answer
+                and solution.needs_diagram
+                and solution.answer.strip().lower() == draft.answer.strip().lower()
+            ):
+                kept.append(self._finish_diagram(figure, draft))
+        return kept
+
+    def _finish_diagram(self, figure: Figure, draft: DraftDiagramQuestion) -> Question:
+        options = [o.strip() for o in draft.options]
+        answer = next(o for o in options if o.lower() == draft.answer.strip().lower())
+        random.shuffle(options)
+        meta = self.library.parents[figure.parent_ids[0]].metadata
+        return Question(
+            type="diagram", question=draft.question.strip(), options=options, answer=answer,
+            explanation=draft.explanation.strip(), figure_id=figure.figure_id,
+            source=Source(
+                document=meta["source"], chapter=meta["chapter_title"], section=meta["section"],
+                page=figure.page,
+                quote=f"Fig. {figure.label}" + (f": {figure.caption}" if figure.caption else ""),
+            ),
+        )
+
+    @staticmethod
+    def _after_diagram(state: State) -> str:
+        request = state["request"]
+        done = len(state["questions"]) >= request.num_questions
+        return END if done or request.question_types == ["diagram"] else "generate_step"
 
     # --- Generation with verification ---
 
@@ -226,7 +397,7 @@ class QuizPipeline:
             prompts.GENERATE, DraftQuiz,
             topic=state["topic"], difficulty=request.difficulty,
             count=missing + (missing + 3) // 4,  # spares, since some will be rejected
-            types=", ".join(request.question_types),
+            types=", ".join(t for t in request.question_types if t != "diagram"),
             avoid=f"Do not repeat these questions:\n{avoid}" if avoid else "",
             passages=_render(state["passages"]),
         )

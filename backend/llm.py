@@ -108,3 +108,23 @@ SOLVE = ChatPromptTemplate.from_messages([
     ("human", "Answer every question. For questions with options, copy the option text exactly."
               "\n\n{questions}"),
 ])
+
+DIAGRAM_GENERATE = (
+    "You are an experienced science teacher writing multiple-choice questions about textbook "
+    "diagrams. " + DATA_RULE + "\n"
+    "- The student sees the diagram but not its caption or the notes.\n"
+    "- The question must need the diagram: read a graph, follow arrows, compare parts, identify a "
+    "part from its position or shape, or predict what happens in the set-up shown.\n"
+    "- Do not ask for a word that can simply be copied from a printed label next to it.\n"
+    "- Say 'the diagram' or 'the graph'. Never mention a figure number, the caption or the notes.\n"
+    "- Exactly 4 options, one clearly right, the others plausible. Read values only where the "
+    "diagram shows them clearly.\n"
+    "- Skip a diagram that is unclear, cut off, or only decorative.\n"
+    "- easy = locate, medium = interpret, hard = reason beyond what is drawn, using the notes."
+)
+
+DIAGRAM_SOLVE = (
+    "You check diagram questions by solving them. Look at the diagram given just before each "
+    "question and answer from it, using the notes only for background. Copy the option text "
+    "exactly. " + DATA_RULE
+)

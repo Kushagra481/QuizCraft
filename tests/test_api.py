@@ -3,7 +3,7 @@ from fastapi.testclient import TestClient
 
 from backend import api
 from backend.library import Library
-from tests.conftest import ScriptedLLM, draft
+from tests.conftest import ScriptedLLM, draft, figure_page, make_pdf
 
 
 @pytest.fixture
@@ -41,3 +41,11 @@ def test_missing_key_is_explained(client, monkeypatch):
     monkeypatch.delenv("GEMINI_API_KEY", raising=False)
     response = client.post("/quiz", json={"topic": "dry ice"})
     assert response.status_code == 503 and "GOOGLE_API_KEY" in response.json()["detail"]
+
+
+def test_figure_images_are_served(client):
+    info = upload(client, make_pdf([figure_page()])).json()
+    assert info["figures"] == 1
+    image = client.get(f"/figures/{info['doc_id']}-f0")
+    assert image.headers["content-type"] == "image/jpeg" and image.content[:2] == b"\xff\xd8"
+    assert client.get("/figures/..%2Flibrary").status_code == 404
