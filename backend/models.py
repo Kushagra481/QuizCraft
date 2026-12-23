@@ -4,7 +4,8 @@ from pydantic import BaseModel, Field
 
 from backend.config import MAX_QUESTIONS
 
-QuestionType = Literal["mcq", "true_false", "fill_blank"]
+TextType = Literal["mcq", "true_false", "fill_blank"]
+QuestionType = Literal[TextType, "diagram"]
 Difficulty = Literal["easy", "medium", "hard"]
 
 
@@ -31,6 +32,7 @@ class Question(BaseModel):
     answer: str
     explanation: str
     source: Source
+    figure_id: str | None = Field(default=None, description="Image at /figures/{figure_id}")
 
 
 class QuizResponse(BaseModel):
@@ -41,6 +43,7 @@ class QuizResponse(BaseModel):
 
 
 # --- What the LLM fills in -------------------------------------------------
+# Fields are written in order, so `working` comes before the answer it leads to.
 
 
 class SearchQueries(BaseModel):
@@ -52,8 +55,9 @@ class PassageGrade(BaseModel):
 
 
 class DraftQuestion(BaseModel):
-    type: QuestionType
+    type: TextType
     question: str
+    working: str = Field(description="Work the answer out step by step before giving it")
     options: list[str] = Field(description="4 for mcq; True, False for true_false; empty otherwise")
     answer: str = Field(description="For mcq and true_false, an exact copy of the right option")
     explanation: str = Field(description="One or two sentences on why the answer is right")
@@ -67,6 +71,7 @@ class DraftQuiz(BaseModel):
 
 class Solution(BaseModel):
     number: int
+    working: str = Field(description="Work the answer out step by step before giving it")
     answer: str = Field(description="Your answer, using only the passage")
     answerable: bool = Field(description="False if the passage does not settle the question")
     single_answer: bool = Field(description="False if more than one option could be right")
@@ -74,3 +79,26 @@ class Solution(BaseModel):
 
 class Solutions(BaseModel):
     solutions: list[Solution]
+
+
+class DraftDiagramQuestion(BaseModel):
+    figure_id: str = Field(description="ID of the diagram, e.g. F2")
+    question: str
+    working: str = Field(description="Work the answer out step by step before giving it")
+    options: list[str] = Field(description="Exactly 4")
+    answer: str = Field(description="An exact copy of the right option")
+    explanation: str = Field(description="One or two sentences on why the answer is right")
+
+
+class DraftDiagramQuiz(BaseModel):
+    questions: list[DraftDiagramQuestion]
+
+
+class DiagramSolution(Solution):
+    needs_diagram: bool = Field(
+        description="False if a student could answer without looking at the diagram"
+    )
+
+
+class DiagramSolutions(BaseModel):
+    solutions: list[DiagramSolution]

@@ -11,6 +11,7 @@ from langchain_core.documents import Document
 from langchain_core.embeddings import Embeddings
 
 from backend import config
+from backend.figures import Figure
 from backend.ingest import parse_pdf
 
 log = logging.getLogger(__name__)
@@ -49,15 +50,17 @@ class DocumentInfo:
     pages: int
     chunks: int
     chapters: dict[int, str]
+    figures: int = 0
 
 
 class Library:
     """Immutable by convention: `add` returns a new library, so readers never see half an update."""
 
-    def __init__(self, documents=(), parents=(), children=(), matrix=None):
+    def __init__(self, documents=(), parents=(), children=(), matrix=None, figures=()):
         self.documents: list[DocumentInfo] = list(documents)
         self.parents: dict[str, Document] = {p.metadata["parent_id"]: p for p in parents}
         self.children: list[Document] = list(children)
+        self.figures: dict[str, Figure] = {f.figure_id: f for f in figures}
         self.matrix = matrix if matrix is not None else np.zeros((0, 0), dtype=np.float32)
 
     def add(self, data: bytes, name: str, embedder: Embeddings) -> tuple["Library", DocumentInfo]:
@@ -69,13 +72,15 @@ class Library:
             embedder.embed_documents([c.page_content for c in parsed.children]), dtype=np.float32
         )
         info = DocumentInfo(
-            parsed.doc_id, name, parsed.pages, len(parsed.children), parsed.chapters
+            parsed.doc_id, name, parsed.pages, len(parsed.children), parsed.chapters,
+            len(parsed.figures),
         )
         return Library(
             [*self.documents, info],
             [*self.parents.values(), *parsed.parents],
             [*self.children, *parsed.children],
             np.vstack([self.matrix, vectors]) if len(self.children) else vectors,
+            [*self.figures.values(), *parsed.figures],
         ), info
 
     def select(self, doc_ids: list[str] | None = None, chapter: int | None = None) -> "Library":
@@ -93,6 +98,10 @@ class Library:
             [p for p in self.parents.values() if wanted(p)],
             [self.children[i] for i in keep],
             self.matrix[keep] if keep else None,
+            [
+                f for f in self.figures.values()
+                if (not doc_ids or f.doc_id in doc_ids) and (chapter is None or f.chapter == chapter)
+            ],
         )
 
     def save(self, folder: Path = config.STORAGE_DIR) -> None:
@@ -102,7 +111,14 @@ class Library:
             "documents": [asdict(d) for d in self.documents],
             "parents": [[p.page_content, p.metadata] for p in self.parents.values()],
             "children": [[c.page_content, c.metadata] for c in self.children],
+            "figures": [
+                {k: v for k, v in vars(f).items() if k != "image"} for f in self.figures.values()
+            ],
         }
+        images = folder / "figures"
+        images.mkdir(exist_ok=True)
+        for figure in self.figures.values():
+            (images / f"{figure.figure_id}.jpg").write_bytes(figure.image)
         # Write then rename, so a crash cannot leave a half-written index behind.
         tmp = folder / "library.json.tmp"
         tmp.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
@@ -110,6 +126,9 @@ class Library:
             np.save(handle, self.matrix.astype(np.float16))
         os.replace(folder / "embeddings.npy.tmp", folder / "embeddings.npy")
         os.replace(tmp, folder / "library.json")
+        for old in images.glob("*.jpg"):
+            if old.stem not in self.figures:
+                old.unlink()
 
     @classmethod
     def load(cls, folder: Path = config.STORAGE_DIR, embedder: Embeddings | None = None) -> "Library":
@@ -132,4 +151,8 @@ class Library:
             matrix = np.array(
                 embedder.embed_documents([c.page_content for c in children]), dtype=np.float32
             )
-        return cls(documents, parents, children, matrix)
+        figures = [
+            Figure(**f, image=(folder / "figures" / f"{f['figure_id']}.jpg").read_bytes())
+            for f in payload.get("figures", [])
+        ]
+        return cls(documents, parents, children, matrix, figures)

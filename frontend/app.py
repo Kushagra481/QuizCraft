@@ -27,7 +27,8 @@ from backend.llm import GeminiLLM  # noqa: E402
 from backend.models import QuizRequest  # noqa: E402
 from backend.retrieval import default_reranker  # noqa: E402
 
-TYPES = {"mcq": "Multiple choice", "true_false": "True or false", "fill_blank": "Fill in the blank"}
+TYPES = {"mcq": "Multiple choice", "true_false": "True or false", "fill_blank": "Fill in the blank",
+         "diagram": "Diagram"}
 
 st.set_page_config(page_title="QuizCraft", page_icon="📘")
 
@@ -90,7 +91,7 @@ with st.form("request"):
     left, right = st.columns(2)
     count = left.slider("Questions", 1, config.MAX_QUESTIONS, 5)
     difficulty = right.select_slider("Difficulty", ["easy", "medium", "hard"], value="medium")
-    types = st.multiselect("Question types", list(TYPES), default=["mcq"], format_func=TYPES.get)
+    types = st.multiselect("Question types", list(TYPES), default=["mcq", "diagram"], format_func=TYPES.get)
     submitted = st.form_submit_button("Create quiz", type="primary")
 
 if submitted:
@@ -139,6 +140,8 @@ if quiz := state.get("quiz"):
             for i, q in enumerate(quiz.questions, start=1):
                 key = f"reply-{state.quiz_id}-{i}"
                 st.markdown(f"**{i}. {q.question}**")
+                if q.figure_id:
+                    st.image(state.library.figures[q.figure_id].image, width=420)
                 if q.options:
                     replies.append(st.radio(
                         "Answer", q.options, index=None, key=key, label_visibility="collapsed"
