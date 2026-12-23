@@ -51,6 +51,13 @@ class SearchQueries(BaseModel):
 
 
 class PassageGrade(BaseModel):
+    taught_about_topic: str = Field(
+        description="What the passages teach about the topic itself, in one or two sentences"
+    )
+    topic_is_taught: bool = Field(
+        description="True if they define, describe or explain the topic itself; false if they only "
+                    "mention it, or only teach something related"
+    )
     relevant_ids: list[str] = Field(description="IDs of passages that teach the topic, e.g. S2")
 
 

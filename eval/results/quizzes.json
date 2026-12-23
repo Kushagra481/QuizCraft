@@ -1,0 +1,1622 @@
+{
+ "Chapter 1": {
+  "seconds": 33,
+  "trace": [
+   "Scope: chapter 1, Matter In Our Surroundings",
+   "Sampled 9 passages across the chapter",
+   "Found 8 diagrams; drafted 4 questions, 4 passed the checks",
+   "Drafted 4 questions, 4 passed the checks"
+  ],
+  "requested": 6,
+  "questions": [
+   {
+    "type": "diagram",
+    "question": "Based on the setup shown in the diagram, what state of matter is being tested for high compressibility?",
+    "options": [
+     "Plasma",
+     "Solid",
+     "Liquid",
+     "Gas"
+    ],
+    "answer": "Gas",
+    "explanation": "The label clearly points to the substance inside the syringe as 'Gas'.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Matter In Our Surroundings",
+     "section": "1.3.3 The gaseous state",
+     "page": 5,
+     "quote": "Fig. 1.4"
+    },
+    "figure_id": "69e08579d00d-f3"
+   },
+   {
+    "type": "diagram",
+    "question": "During the laboratory process shown in the diagram, what state change occurs to the camphor inside the apparatus?",
+    "options": [
+     "Gas to liquid (condensation)",
+     "Solid to liquid (melting)",
+     "Liquid to gas (vaporisation)",
+     "Solid directly to gas (sublimation)"
+    ],
+    "answer": "Solid directly to gas (sublimation)",
+    "explanation": "Camphor undergoes sublimation when heated, turning straight from a solid into vapours without passing through a liquid phase.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Matter In Our Surroundings",
+     "section": "1.4.1 Effect of change of temperature",
+     "page": 8,
+     "quote": "Fig. 1.7: Sublimation of camphor"
+    },
+    "figure_id": "69e08579d00d-f6"
+   },
+   {
+    "type": "diagram",
+    "question": "In the process illustrated in the diagram, what happens to the salt particles when they are stirred into the water?",
+    "options": [
+     "They float on top of the water surface because they are less dense.",
+     "They expand in size to match the volume of the water.",
+     "They get into the spaces between the particles of water.",
+     "They react chemically to form a solid precipitate at the bottom."
+    ],
+    "answer": "They get into the spaces between the particles of water.",
+    "explanation": "The diagram and its context show that dissolving salt involves particles spreading to occupy the empty spaces between water particles.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Matter In Our Surroundings",
+     "section": "1.1.1 Matter is made up of particles",
+     "page": 1,
+     "quote": "Fig. 1.1: When we dissolve salt in water, the particles of salt get into the spaces between particles of water."
+    },
+    "figure_id": "69e08579d00d-f0"
+   },
+   {
+    "type": "mcq",
+    "question": "What happens to the rate of diffusion when the temperature of matter is increased?",
+    "options": [
+     "It becomes faster",
+     "It becomes slower",
+     "It stops completely",
+     "It remains completely unchanged"
+    ],
+    "answer": "It becomes faster",
+    "explanation": "Heating adds thermal energy which causes the particles to move more quickly, thereby increasing the rate of diffusion.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Matter In Our Surroundings",
+     "section": "1.2.2 Particles of matter are continuously moving",
+     "page": 3,
+     "quote": "We also observe that on heating, diffusion becomes faster."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "Why is the rate of diffusion higher in liquids than in solids?",
+    "options": [
+     "Particles in liquids move freely and have greater space between each other",
+     "Liquids do not contain any spaces between their particles",
+     "Solid particles move much faster than liquid particles",
+     "Particles in liquids are tightly packed and fixed in position"
+    ],
+    "answer": "Particles in liquids move freely and have greater space between each other",
+    "explanation": "Because liquid particles have more freedom of movement and more space between them compared to solids, they can intermix and diffuse at a higher rate.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Matter In Our Surroundings",
+     "section": "1.3.2 The liquid state",
+     "page": 5,
+     "quote": "This is due to the fact that in the liquid state, particles move freely and have greater space between each other as compared to particles in the solid state."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "What causes a gas to exert pressure on the walls of its container?",
+    "options": [
+     "The force exerted by gas particles per unit area hitting the container walls",
+     "The condensation of gas particles into liquid droplets on the surface",
+     "The total lack of motion among the gas particles inside the vessel",
+     "The absorption of heat energy from the external environment"
+    ],
+    "answer": "The force exerted by gas particles per unit area hitting the container walls",
+    "explanation": "Due to random, high-speed movements, gas particles collide with each other and the container walls, creating pressure through the force exerted per unit area.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Matter In Our Surroundings",
+     "section": "1.3.3 The gaseous state",
+     "page": 5,
+     "quote": "The pressure exerted by the gas is because of this force exerted by gas particles per unit area on the walls of the container."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   }
+  ]
+ },
+ "Chapter 2": {
+  "seconds": 36,
+  "trace": [
+   "Scope: chapter 2, Is Matter Around Us Pure?",
+   "Sampled 9 passages across the chapter",
+   "Found 3 diagrams; drafted 4 questions, 4 passed the checks",
+   "Drafted 4 questions, 3 passed the checks"
+  ],
+  "requested": 6,
+  "questions": [
+   {
+    "type": "diagram",
+    "question": "Based on the steps shown for preparing the filter paper, what is the final shape of the paper placed inside the funnel?",
+    "options": [
+     "A flat square",
+     "A cone",
+     "A cylinder",
+     "A flat semicircle"
+    ],
+    "answer": "A cone",
+    "explanation": "Step (c) clearly shows the folded filter paper opened up into the shape of a cone to fit inside the funnel.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Is Matter Around Us Pure?",
+     "section": "2.2 What is a Solution?",
+     "page": 15,
+     "quote": "Fig. 2.2: Filtration"
+    },
+    "figure_id": "69e08579d00d-f9"
+   },
+   {
+    "type": "diagram",
+    "question": "What is the purpose of the glass rod shown in the filtration setup?",
+    "options": [
+     "To safely guide the liquid into the funnel",
+     "To heat the solution before filtering",
+     "To grind solid particles in the funnel",
+     "To stir the filtrate in the test tube"
+    ],
+    "answer": "To safely guide the liquid into the funnel",
+    "explanation": "The liquid is poured down the glass rod to direct it steadily into the filter paper inside the funnel.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Is Matter Around Us Pure?",
+     "section": "2.2 What is a Solution?",
+     "page": 15,
+     "quote": "Fig. 2.2: Filtration"
+    },
+    "figure_id": "69e08579d00d-f9"
+   },
+   {
+    "type": "diagram",
+    "question": "In the experimental setup, why does container (b) make the path of light visible while container (a) does not?",
+    "options": [
+     "Container (a) has a thicker glass wall blocking the light.",
+     "Container (a) is illuminated by a weaker torch.",
+     "Container (b) contains particles large enough to scatter the light beam.",
+     "Container (b) contains a true solution that absorbs all light."
+    ],
+    "answer": "Container (b) contains particles large enough to scatter the light beam.",
+    "explanation": "Colloidal particles in container (b) scatter the light passing through, making the path visible due to the Tyndall effect, unlike the solution in container (a).",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Is Matter Around Us Pure?",
+     "section": "2.2.3 What is a colloidal solution?",
+     "page": 17,
+     "quote": "Fig. 2.3: (a) Solution of copper sulphate does not show Tyndall effect, (b) mixture of water and milk shows Tyndall effect."
+    },
+    "figure_id": "69e08579d00d-f10"
+   },
+   {
+    "type": "mcq",
+    "question": "What is air classified as in terms of mixtures?",
+    "options": [
+     "A colloidal suspension",
+     "A pure single element",
+     "A homogeneous mixture of a number of gases",
+     "A heterogeneous mixture of solids"
+    ],
+    "answer": "A homogeneous mixture of a number of gases",
+    "explanation": "Air is explicitly stated to be a homogeneous mixture comprising several gases, with nitrogen and oxygen as its main constituents.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Is Matter Around Us Pure?",
+     "section": "2.2 What is a Solution?",
+     "page": 16,
+     "quote": "Air is a homogeneous mixture of a number of gases."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "How are the particles of a colloid described in terms of their visibility and distribution?",
+    "options": [
+     "Settling down quickly when left undisturbed",
+     "Completely dissolved to form a true solution with particles smaller than 1 nm",
+     "Uniformly spread throughout the solution and too small to be seen with naked eyes",
+     "Too large to pass through filter paper and clearly visible to the naked eye"
+    ],
+    "answer": "Uniformly spread throughout the solution and too small to be seen with naked eyes",
+    "explanation": "Colloidal particles are uniformly distributed and small enough that they cannot be seen with the naked eye, though they are large enough to scatter light.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Is Matter Around Us Pure?",
+     "section": "2.2.3 What is a colloidal solution?",
+     "page": 17,
+     "quote": "The particles of a colloid are uniformly spread throughout the solution. Due to the relatively smaller size of particles, as compared to that of a suspension, the mixture appears to be homogeneous. But actually, a colloidal solution is a heterogeneous mixture... Because of the small size of colloidal particles, we cannot see them with naked eyes."
+    },
+    "figure_id": null,
+    "quote_support": 0.9629629629629629
+   },
+   {
+    "type": "mcq",
+    "question": "Which of the following statements correctly distinguishes mixtures from compounds based on their composition and properties?",
+    "options": [
+     "A mixture has a variable composition and shows the properties of the constituent substances.",
+     "A compound has a variable composition and can be separated easily by physical methods.",
+     "A compound is formed without any chemical reaction between elements.",
+     "A mixture has a fixed composition and shows totally different properties from its constituents."
+    ],
+    "answer": "A mixture has a variable composition and shows the properties of the constituent substances.",
+    "explanation": "Mixtures retain the properties of their individual constituent substances and can have a variable composition, unlike compounds which have fixed compositions and new properties.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Is Matter Around Us Pure?",
+     "section": "2.4.2 Compounds",
+     "page": 21,
+     "quote": "2. A mixture has a variable composition. ... 3. A mixture shows the properties of the constituent substances."
+    },
+    "figure_id": null,
+    "quote_support": 0.7333333333333333
+   }
+  ]
+ },
+ "Chapter 3": {
+  "seconds": 23,
+  "trace": [
+   "Scope: chapter 3, Atoms And Molecules",
+   "Sampled 9 passages across the chapter",
+   "Found 4 diagrams; drafted 4 questions, 4 passed the checks",
+   "Drafted 4 questions, 4 passed the checks"
+  ],
+  "requested": 6,
+  "questions": [
+   {
+    "type": "diagram",
+    "question": "According to the symbols shown in the diagram, how did Dalton represent an atom of carbon?",
+    "options": [
+     "A circle with a dot in the centre",
+     "An empty white circle",
+     "A shaded circle",
+     "A circle divided by a cross"
+    ],
+    "answer": "A shaded circle",
+    "explanation": "Dalton's symbol for carbon is shown as a shaded circular shape, while hydrogen has a dot in the centre and oxygen is a plain white circle.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Atoms And Molecules",
+     "section": "3.2.1 What are the modern day symbols of atoms of different elements?",
+     "page": 28,
+     "quote": "Fig. 3.3: Symbols for some elements as proposed by Dalton"
+    },
+    "figure_id": "69e08579d00d-f13"
+   },
+   {
+    "type": "diagram",
+    "question": "Which two elements in the diagram are represented by circular symbols containing a capital letter inside?",
+    "options": [
+     "Gold and Mercury",
+     "Copper and Lead",
+     "Iron and Sulphur",
+     "Hydrogen and Oxygen"
+    ],
+    "answer": "Copper and Lead",
+    "explanation": "Dalton represented certain elements using their initial letters placed inside a circle, as seen with 'C' for copper and 'L' for lead.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Atoms And Molecules",
+     "section": "3.2.1 What are the modern day symbols of atoms of different elements?",
+     "page": 28,
+     "quote": "Fig. 3.3: Symbols for some elements as proposed by Dalton"
+    },
+    "figure_id": "69e08579d00d-f13"
+   },
+   {
+    "type": "diagram",
+    "question": "In the experimental setup shown, why is a cork used on the mouth of the conical flask?",
+    "options": [
+     "To increase the pressure inside the conical flask",
+     "To prevent any reactants or products from escaping",
+     "To heat the solution inside the flask",
+     "To suspend the thread holding the ignition tube"
+    ],
+    "answer": "To prevent any reactants or products from escaping",
+    "explanation": "Putting a cork on the flask ensures a closed system so that no mass is lost as gas or vapor during the reaction.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Atoms And Molecules",
+     "section": "3.1.1 Law of conservation of mass",
+     "page": 26,
+     "quote": "Fig. 3.1: Ignition tube containing solution of X, dipped in a conical flask containing solution of Y"
+    },
+    "figure_id": "69e08579d00d-f11"
+   },
+   {
+    "type": "mcq",
+    "question": "According to the law of constant proportions as stated by Proust, what is always true about the elements in a chemical substance?",
+    "options": [
+     "They are always present in equal numbers of atoms",
+     "They are derived only from natural water sources",
+     "They combine in a 1:1 atomic ratio",
+     "They are present in definite proportions by mass"
+    ],
+    "answer": "They are present in definite proportions by mass",
+    "explanation": "The law of constant proportions states that elements in a chemical substance are always present in definite proportions by mass.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Atoms And Molecules",
+     "section": "3.1.2 Law of constant proportions",
+     "page": 27,
+     "quote": "This law was stated by Proust as “In a chemical substance the elements are always present in definite proportions by mass”."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "What is the ratio by number of atoms for a water molecule (H2O)?",
+    "options": [
+     "1:8",
+     "2:1",
+     "1:2",
+     "8:1"
+    ],
+    "answer": "2:1",
+    "explanation": "Dividing the mass ratios by their respective atomic masses yields a simplest atomic ratio of 2 hydrogen atoms to 1 oxygen atom.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Atoms And Molecules",
+     "section": "3.3.2 Molecules of compounds",
+     "page": 31,
+     "quote": "Thus, the ratio by number of atoms for water is H:O = 2:1."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "When writing the chemical formula for magnesium chloride, why is the formula written as MgCl2?",
+    "options": [
+     "Because chloride has a valency of 2+ while magnesium has 1-",
+     "Because magnesium has two chloride ions for each magnesium ion to balance charges",
+     "Because chlorine always exists as a single atom in compounds",
+     "Because the atomic mass of chlorine is double that of magnesium"
+    ],
+    "answer": "Because magnesium has two chloride ions for each magnesium ion to balance charges",
+    "explanation": "The positive charge of Mg2+ and the negative charges of two Cl- ions must balance each other to ensure the overall structure is neutral.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Atoms And Molecules",
+     "section": "3.4.1 Formulae of simple compounds",
+     "page": 33,
+     "quote": "Thus, in magnesium chloride, there are two chloride ions (Cl- ) for each magnesium ion (Mg2+). The positive and negative charges must balance each other and the overall structure must be neutral."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   }
+  ]
+ },
+ "Chapter 4": {
+  "seconds": 35,
+  "trace": [
+   "Scope: chapter 4, Structure Of The Atom",
+   "Sampled 9 passages across the chapter",
+   "Found 4 diagrams; drafted 4 questions, 4 passed the checks",
+   "Drafted 4 questions, 4 passed the checks"
+  ],
+  "requested": 6,
+  "questions": [
+   {
+    "type": "diagram",
+    "question": "According to the diagram representing energy levels in an atom, which shell corresponds to the principal quantum number n = 3?",
+    "options": [
+     "K shell",
+     "L shell",
+     "M shell",
+     "N shell"
+    ],
+    "answer": "M shell",
+    "explanation": "The diagram labels the third shell from the inside outward as the M shell, corresponding to n = 3.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Structure Of The Atom",
+     "section": "4.2.3 Bohr’s model of atom",
+     "page": 41,
+     "quote": "Fig. 4.3: A few energy levels in an atom"
+    },
+    "figure_id": "69e08579d00d-f17"
+   },
+   {
+    "type": "diagram",
+    "question": "In the diagram showing Thomson's model of an atom, how are the electrons represented?",
+    "options": [
+     "As circular orbits concentric with the outer boundary",
+     "As rays passing straight through the sphere",
+     "As embedded particles marked with negative signs inside the positive sphere",
+     "As a central nucleus containing protons"
+    ],
+    "answer": "As embedded particles marked with negative signs inside the positive sphere",
+    "explanation": "The diagram depicts electrons as negatively charged particles scattered within a uniform positive sphere.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Structure Of The Atom",
+     "section": "4.2.1 Thomson’s model of an atom",
+     "page": 39,
+     "quote": "Fig. 4.1: Thomson’s model of an atom"
+    },
+    "figure_id": "69e08579d00d-f15"
+   },
+   {
+    "type": "diagram",
+    "question": "Based on the schematic atomic structures shown in the diagram, which element has electrons distributed in three shells?",
+    "options": [
+     "Neon (Ne)",
+     "Carbon (C)",
+     "Sodium (Na)",
+     "Lithium (Li)"
+    ],
+    "answer": "Sodium (Na)",
+    "explanation": "Sodium is the first element in the third row, meaning its atomic structure is drawn with three concentric circles representing three occupied shells.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Structure Of The Atom",
+     "section": "4.4 Valency",
+     "page": 42,
+     "quote": "Fig. 4.4: Schematic atomic structure of the first eighteen elements"
+    },
+    "figure_id": "69e08579d00d-f18"
+   },
+   {
+    "type": "mcq",
+    "question": "Which of the following describes how Thomson compared his model of an atom to a Christmas pudding?",
+    "options": [
+     "The neutrons were embedded uniformly throughout the pudding structure.",
+     "The positive charge was concentrated entirely in the center like a core.",
+     "The electrons were like currants or dry fruits in a spherical pudding.",
+     "The mass was evenly distributed with no internal particles present."
+    ],
+    "answer": "The electrons were like currants or dry fruits in a spherical pudding.",
+    "explanation": "Thomson compared electrons in a sphere of positive charge to currants in a Christmas pudding.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Structure Of The Atom",
+     "section": "4.2.1 Thomson’s model of an atom",
+     "page": 39,
+     "quote": "The electrons, in a sphere of positive charge, were like currants (dry fruits) in a spherical Christmas pudding."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "Based on Rutherford's alpha-particle scattering experiment, what did the deflection of a very small fraction of alpha-particles by 180 degrees indicate?",
+    "options": [
+     "All the positive charge and mass of the atom were concentrated in a very small volume.",
+     "The nucleus has a radius about 105 times larger than the radius of the atom.",
+     "Alpha-particles are repelled exclusively by the electrons located in the outer shells.",
+     "Most of the space inside the atom is completely filled with dense electrons."
+    ],
+    "answer": "All the positive charge and mass of the atom were concentrated in a very small volume.",
+    "explanation": "Deflection by 180 degrees showed that all positive charge and mass were concentrated in a tiny volume.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Structure Of The Atom",
+     "section": "4.2.2 Rutherford’s model of an atom",
+     "page": 40,
+     "quote": "A very small fraction of α-particles were deflected by 1800 ,indicating that all the positive charge and mass of the gold atom were concentrated in a very small volume within the atom."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "According to Neils Bohr's postulates, what happens while electrons revolve in discrete orbits?",
+    "options": [
+     "They continuously emit radiation.",
+     "They do not radiate energy.",
+     "They absorb energy from the nucleus.",
+     "They spiral inwards toward the center."
+    ],
+    "answer": "They do not radiate energy.",
+    "explanation": "Bohr's model states that electrons do not radiate energy while revolving in their discrete orbits.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Structure Of The Atom",
+     "section": "4.2.3 Bohr’s model of atom",
+     "page": 41,
+     "quote": "While revolving in discrete orbits the electrons do not radiate energy."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   }
+  ]
+ },
+ "Chapter 5": {
+  "seconds": 22,
+  "trace": [
+   "Scope: chapter 5, The Fundamental Unit Of Life",
+   "Sampled 9 passages across the chapter",
+   "Found 7 diagrams; drafted 4 questions, 4 passed the checks",
+   "Drafted 4 questions, 4 passed the checks"
+  ],
+  "requested": 6,
+  "questions": [
+   {
+    "type": "diagram",
+    "question": "Based on the shapes shown in the diagram, which human cell type is specialized with a long, branching structure to transmit signals over distances?",
+    "options": [
+     "Bone cell",
+     "Nerve cell",
+     "Ovum",
+     "Smooth muscle cell"
+    ],
+    "answer": "Nerve cell",
+    "explanation": "Nerve cells possess a distinctive branched shape ideal for receiving and conducting nerve impulses across the body.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "The Fundamental Unit Of Life",
+     "section": "5.1 What are Living Organisms Made Up of?",
+     "page": 50,
+     "quote": "Fig. 5.3: Various cells from the human body"
+    },
+    "figure_id": "69e08579d00d-f21"
+   },
+   {
+    "type": "diagram",
+    "question": "Looking at the plant cell diagram, which organelle is shown containing stacked internal membrane structures and is labeled twice in different parts of the cytoplasm?",
+    "options": [
+     "Lysosome",
+     "Chloroplast",
+     "Nucleus",
+     "Mitochondrion"
+    ],
+    "answer": "Chloroplast",
+    "explanation": "Chloroplasts contain chlorophyll and are labeled in two distinct locations within the cytoplasm of the plant cell diagram.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "The Fundamental Unit Of Life",
+     "section": "5.2.5 Cell organelles",
+     "page": 56,
+     "quote": "Fig. 5.6: Plant cell"
+    },
+    "figure_id": "69e08579d00d-f24"
+   },
+   {
+    "type": "diagram",
+    "question": "In the diagram of a prokaryotic cell, what central region containing genetic material is indicated without being enclosed by a nuclear membrane?",
+    "options": [
+     "Ribosomes",
+     "Plasma membrane",
+     "Nucleoid",
+     "Cell wall"
+    ],
+    "answer": "Nucleoid",
+    "explanation": "Prokaryotic cells lack a true membrane-bound nucleus, instead holding their genetic material in an unstructured region called the nucleoid.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "The Fundamental Unit Of Life",
+     "section": "5.2.3 Nucleus",
+     "page": 54,
+     "quote": "Fig. 5.4: Prokaryotic cell"
+    },
+    "figure_id": "69e08579d00d-f22"
+   },
+   {
+    "type": "mcq",
+    "question": "What is the net result when an animal cell is placed in a hypotonic solution?",
+    "options": [
+     "The cell will swell up because water enters by osmosis.",
+     "The cell will stay the same size due to equal water movement.",
+     "The cell will dissolve because of high solute concentration.",
+     "The cell will shrink because water leaves the cell."
+    ],
+    "answer": "The cell will swell up because water enters by osmosis.",
+    "explanation": "In a hypotonic solution, more water enters the cell than leaves, causing it to swell.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "The Fundamental Unit Of Life",
+     "section": "5.2.1 Plasma membrane or cell membrane",
+     "page": 52,
+     "quote": "If the medium surrounding the cell has a higher water concentration than the cell, meaning that the outside solution is very dilute, the cell will gain water by osmosis."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "Which components make up the flexible plasma membrane?",
+    "options": [
+     "Lipids and proteins",
+     "Cellulose and starch",
+     "Amino acids and sugars",
+     "DNA and RNA"
+    ],
+    "answer": "Lipids and proteins",
+    "explanation": "The plasma membrane is composed of organic molecules known as lipids and proteins.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "The Fundamental Unit Of Life",
+     "section": "5.2.1 Plasma membrane or cell membrane",
+     "page": 52,
+     "quote": "The plasma membrane is flexible and is made up of organic molecules called lipids and proteins."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "What structural feature distinguishes the nuclear region of a prokaryotic cell from that of a eukaryotic cell?",
+    "options": [
+     "Prokaryotes have multiple chromosomes enclosed within a double membrane.",
+     "Prokaryotes lack a nuclear membrane, leaving an undefined region called a nucleoid.",
+     "Eukaryotes lack chromatin material entirely while prokaryotes have dense chromatin.",
+     "Prokaryotes possess a true nucleus containing packaged linear chromosomes."
+    ],
+    "answer": "Prokaryotes lack a nuclear membrane, leaving an undefined region called a nucleoid.",
+    "explanation": "In prokaryotes, the absence of a nuclear membrane results in an undefined nuclear region called a nucleoid.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "The Fundamental Unit Of Life",
+     "section": "5.2.3 Nucleus",
+     "page": 54,
+     "quote": "In some organisms like bacteria, the nuclear region of the cell may be poorly defined due to the absence of a nuclear membrane. Such an undefined nuclear region containing only nucleic acids is called a nucleoid."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   }
+  ]
+ },
+ "Chapter 6": {
+  "seconds": 24,
+  "trace": [
+   "Scope: chapter 6, Tissues",
+   "Sampled 9 passages across the chapter",
+   "Found 11 diagrams; drafted 4 questions, 4 passed the checks",
+   "Drafted 4 questions, 4 passed the checks"
+  ],
+  "requested": 6,
+  "questions": [
+   {
+    "type": "diagram",
+    "question": "In the neuron shown in the diagram, which part receives nerve impulses from the nerve endings of other nerve cells?",
+    "options": [
+     "Dendrite",
+     "Nucleus",
+     "Nerve ending",
+     "Axon"
+    ],
+    "answer": "Dendrite",
+    "explanation": "Dendrites are short, branched parts arising from the cell body that receive signals from neighboring nerve endings.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Tissues",
+     "section": "6.3.4 Nervous tissue",
+     "page": 69,
+     "quote": "Fig. 6.12: Neuron—a unit of nervous tissue"
+    },
+    "figure_id": "69e08579d00d-f36"
+   },
+   {
+    "type": "diagram",
+    "question": "Which specific cellular component is most prominently displayed within the large storage spaces of the connective tissue cells shown in the diagram?",
+    "options": [
+     "Haversian canal",
+     "Collagen fiber bundle",
+     "Chondrocyte matrix",
+     "Fat droplet"
+    ],
+    "answer": "Fat droplet",
+    "explanation": "The large rounded structures inside these adipocytes in the adipose tissue diagram are stored fat droplets.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Tissues",
+     "section": "6.3.2 Connective tissue",
+     "page": 67,
+     "quote": "Fig. 6.10: Types of connective tissues: (a) types of blood cells, (b) compact bone, (c) hyaline cartilage, (d) areolar tissue, (e) adipose tissue"
+    },
+    "figure_id": "69e08579d00d-f34"
+   },
+   {
+    "type": "diagram",
+    "question": "In the experimental setup shown in the diagram, why are the roots of the onion bulb in Jar 2 expected to stop growing longer after day 4?",
+    "options": [
+     "Cutting the root tips removed the apical meristem responsible for increasing length.",
+     "The water level in Jar 2 was lowered below the roots.",
+     "The onion bulb in Jar 2 was exposed to too much light.",
+     "Jar 2 lacked essential nutrients compared to Jar 1."
+    ],
+    "answer": "Cutting the root tips removed the apical meristem responsible for increasing length.",
+    "explanation": "The apical meristem found at the growing tips of roots drives elongation, so cutting the tip halts this growth.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Tissues",
+     "section": "6.2.1 Meristematic tissue",
+     "page": 61,
+     "quote": "Fig. 6.1: Growth of roots in onion bulbs"
+    },
+    "figure_id": "69e08579d00d-f26"
+   },
+   {
+    "type": "mcq",
+    "question": "How do apical meristems contribute to the overall development of a plant?",
+    "options": [
+     "They increase the length of the stem and the root.",
+     "They form a protective waxy layer against water loss.",
+     "They increase the girth of the stem or root.",
+     "They transport food and water throughout the plant."
+    ],
+    "answer": "They increase the length of the stem and the root.",
+    "explanation": "Apical meristems are located at the growing tips of stems and roots, where they function to increase the length of those plant parts.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Tissues",
+     "section": "6.2.1 Meristematic tissue",
+     "page": 61,
+     "quote": "Apical meristem is present at the growing tips of stems and roots and increases the length of the stem and the root."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "What is the primary function of stomata found in the epidermis of plant leaves?",
+    "options": [
+     "Providing structural support and rigidity",
+     "Transporting minerals vertically from roots",
+     "Storing food and water reserves",
+     "Exchanging gases with the atmosphere"
+    ],
+    "answer": "Exchanging gases with the atmosphere",
+    "explanation": "Stomata are small pores in the epidermis enclosed by guard cells that are necessary for gas exchange with the surrounding atmosphere.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Tissues",
+     "section": "6.2.2 Permanent tissue",
+     "page": 63,
+     "quote": "They are necessary for exchanging gases with the atmosphere."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "Why is simple squamous epithelium ideally suited for locations like lung alveoli and blood vessels?",
+    "options": [
+     "It provides a thick protective barrier against mechanical injury.",
+     "It consists of extremely thin and flat cells that form a delicate lining for transportation of substances.",
+     "It secretes a waxy, water-resistant layer to prevent water loss.",
+     "It contains cilia that actively sweep foreign particles away."
+    ],
+    "answer": "It consists of extremely thin and flat cells that form a delicate lining for transportation of substances.",
+    "explanation": "Simple squamous epithelial cells are extremely thin and flat, making them well suited for areas where substances are transported through a selectively permeable surface.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Tissues",
+     "section": "6.3.1 Epithelial tissue",
+     "page": 65,
+     "quote": "For example, in cells lining blood vessels or lung alveoli, where transportation of substances occurs through a selectively permeable surface, there is a simple flat kind of epithelium. This is called the simple squamous epithelium"
+    },
+    "figure_id": null,
+    "quote_support": 0.9393939393939394
+   }
+  ]
+ },
+ "Chapter 7": {
+  "seconds": 23,
+  "trace": [
+   "Scope: chapter 7, Motion",
+   "Sampled 9 passages across the chapter",
+   "Found 8 diagrams; drafted 4 questions, 3 passed the checks",
+   "Drafted 4 questions, 4 passed the checks"
+  ],
+  "requested": 6,
+  "questions": [
+   {
+    "type": "diagram",
+    "question": "In graph (a) of the diagram, what is the initial velocity of the object at time t = 0 s?",
+    "options": [
+     "20 m s⁻¹",
+     "10 m s⁻¹",
+     "15 m s⁻¹",
+     "30 m s⁻¹"
+    ],
+    "answer": "20 m s⁻¹",
+    "explanation": "The y-intercept of the velocity-time line in graph (a) is at 20 m s⁻¹, representing the velocity at zero seconds.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Motion",
+     "section": "7.4.2 Velocity-time graphs",
+     "page": 80,
+     "quote": "Fig. 7.7: Velocity-time graphs of an object in nonuniformly accelerated motion."
+    },
+    "figure_id": "69e08579d00d-f43"
+   },
+   {
+    "type": "diagram",
+    "question": "Based on the velocity-time graph, what is the velocity of the car at time t1?",
+    "options": [
+     "50 km h⁻¹",
+     "40 km h⁻¹",
+     "20 km h⁻¹",
+     "30 km h⁻¹"
+    ],
+    "answer": "40 km h⁻¹",
+    "explanation": "The graph shows a straight horizontal line at 40 km h⁻¹, indicating that the car's velocity is constant at this value for all times shown between t₁ and t₂.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Motion",
+     "section": "7.4.2 Velocity-time graphs",
+     "page": 79,
+     "quote": "Fig. 7.5: Velocity-time graph for uniform motion of a car"
+    },
+    "figure_id": "69e08579d00d-f41"
+   },
+   {
+    "type": "diagram",
+    "question": "Using the scale on the straight line path, what is the distance between point O and point C?",
+    "options": [
+     "15 km",
+     "35 km",
+     "60 km",
+     "25 km"
+    ],
+    "answer": "25 km",
+    "explanation": "Point O is located at the 0 km mark and point C is located at the 25 km mark on the reference scale.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Motion",
+     "section": "7.1.1 Motion along a straight line",
+     "page": 73,
+     "quote": "Fig. 7.1: Positions of an object on a straight line path"
+    },
+    "figure_id": "69e08579d00d-f37"
+   },
+   {
+    "type": "mcq",
+    "question": "What happens to the acceleration of a bicycle when Rahul paddles to attain 6 m s-1 in 30 s starting from a stationary position?",
+    "options": [
+     "-0.2 m s-2",
+     "-0.4 m s-2",
+     "0.2 m s-2",
+     "0.4 m s-2"
+    ],
+    "answer": "0.2 m s-2",
+    "explanation": "Using the formula for acceleration, subtracting initial velocity from final velocity and dividing by time gives 0.2 m s-2.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Motion",
+     "section": "7.3 Rate of Change of Velocity",
+     "page": 77,
+     "quote": "The acceleration of the bicycle in the first case is 0.2 m s–2 and in the second case, it is –0.4 m s–2 ."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "A car accelerates from an initial velocity of 18 km h-1 (5 m s-1) to 36 km h-1 (10 m s-1) in 5 seconds. What is the distance covered by the car during this time?",
+    "options": [
+     "12.5 m",
+     "37.5 m",
+     "50 m",
+     "25 m"
+    ],
+    "answer": "37.5 m",
+    "explanation": "Applying the second equation of motion with the given initial velocity, time, and acceleration yields a distance of 37.5 meters.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Motion",
+     "section": "7.5 Equations of Motion",
+     "page": 82,
+     "quote": "The acceleration of the car is 1 m s–2 and the distance covered is 37.5 m."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "If the brakes applied to a car produce an acceleration of -6 m s-2 and the car takes 2 seconds to stop, how far does it travel before stopping?",
+    "options": [
+     "24 m",
+     "12 m",
+     "36 m",
+     "6 m"
+    ],
+    "answer": "12 m",
+    "explanation": "Calculating using the initial velocity of 12 m s-1 found from the velocity and acceleration time, the distance travelled before stopping is 12 meters.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Motion",
+     "section": "7.5 Equations of Motion",
+     "page": 82,
+     "quote": "Thus, the car will move 12 m before it stops after the application of brakes."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   }
+  ]
+ },
+ "Chapter 8": {
+  "seconds": 42,
+  "trace": [
+   "Scope: chapter 8, Force And Laws Of Motion",
+   "Sampled 9 passages across the chapter",
+   "Found 11 diagrams; drafted 4 questions, 4 passed the checks",
+   "Drafted 4 questions, 4 passed the checks"
+  ],
+  "requested": 6,
+  "questions": [
+   {
+    "type": "diagram",
+    "question": "In the diagram, a gun exerts a forward force on the bullet. Why is the resulting acceleration of the gun much less than that of the bullet?",
+    "options": [
+     "The bullet exerts no force back on the gun",
+     "The recoil force acts in the same direction as the bullet",
+     "The gun has a much greater mass than the bullet",
+     "The gun experiences no frictional force from the air"
+    ],
+    "answer": "The gun has a much greater mass than the bullet",
+    "explanation": "Although the action and reaction forces are equal in magnitude, acceleration depends on mass according to the second law of motion; the much larger mass of the gun results in a much smaller acceleration.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Force And Laws Of Motion",
+     "section": "8.5 Third Law of Motion",
+     "page": 95,
+     "quote": "Fig. 8.11: A forward force on the bullet and recoil of the gun."
+    },
+    "figure_id": "69e08579d00d-f54"
+   },
+   {
+    "type": "diagram",
+    "question": "When a fast-moving striker hits the bottom of the pile in the carom board diagram, only the bottom coin moves out quickly while the rest fall vertically. What property explains the vertical fall of the remaining coins?",
+    "options": [
+     "Frictional acceleration",
+     "Momentum",
+     "Inertia",
+     "Balanced force"
+    ],
+    "answer": "Inertia",
+    "explanation": "The remaining coins in the pile tend to stay at rest due to their inertia once the bottom coin is quickly struck away.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Force And Laws Of Motion",
+     "section": "8.2 First Law of Motion",
+     "page": 90,
+     "quote": "Fig. 8.6: Only the carom coin at the bottom of a pile is removed when a fast moving carom coin (or striker) hits it."
+    },
+    "figure_id": "69e08579d00d-f50"
+   },
+   {
+    "type": "diagram",
+    "question": "In the series of situations shown in the diagram, what causes the box to remain stationary in parts (a) and (b)?",
+    "options": [
+     "The pushing force is greater than the friction force",
+     "The floor is completely frictionless",
+     "There is no gravitational pull on the box",
+     "The friction force balances the pushing force"
+    ],
+    "answer": "The friction force balances the pushing force",
+    "explanation": "In diagrams (a) and (b), the force of friction acting in the opposite direction balances the push from the children, resulting in zero net force and no motion.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Force And Laws Of Motion",
+     "section": "8.1 Balanced and Unbalanced Forces",
+     "page": 88,
+     "quote": "Fig. 8.4"
+    },
+    "figure_id": "69e08579d00d-f48"
+   },
+   {
+    "type": "mcq",
+    "question": "Which of the following scenarios describes balanced forces acting on an object?",
+    "options": [
+     "A wooden block pulled from both sides with equal forces",
+     "A marble rolling down an inclined plane under gravity",
+     "A wooden block pulled from both sides with opposite forces of different magnitudes",
+     "A carom coin moving out quickly after a striker hits it"
+    ],
+    "answer": "A wooden block pulled from both sides with equal forces",
+    "explanation": "When a block is pulled from both sides with equal forces, the forces are balanced and do not change the state of rest or motion of the object.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Force And Laws Of Motion",
+     "section": "8.1 Balanced and Unbalanced Forces",
+     "page": 88,
+     "quote": "But, if the block is pulled from both the sides with equal forces, the block will not move. Such forces are called balanced forces and do not change the state of rest or of motion of an object."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "Based on Galileo’s observations with an inclined plane, what is required to sustain the uniform motion of a marble on a horizontal plane with zero slope?",
+    "options": [
+     "No net force",
+     "An increasing gravitational force",
+     "A decreasing frictional force",
+     "A continuous unbalanced force"
+    ],
+    "answer": "No net force",
+    "explanation": "No net force is needed to sustain the uniform motion of an object once it is moving on a frictionless horizontal plane.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Force And Laws Of Motion",
+     "section": "8.2 First Law of Motion",
+     "page": 89,
+     "quote": "It thus suggests that an unbalanced (external) force is required to change the motion of the marble but no net force is needed to sustain the uniform motion of the marble."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "Which force calculation requires a greater force according to the principles of the second law of motion?",
+    "options": [
+     "Stopping a motorcar with 7500 N of braking force",
+     "Accelerating a 4 kg mass at 2 m s-2",
+     "Accelerating a 2 kg mass at 5 m s-2",
+     "Accelerating a 1000 kg motorcar at 4 m s-2"
+    ],
+    "answer": "Accelerating a 2 kg mass at 5 m s-2",
+    "explanation": "Multiplying mass by acceleration gives 10 N for the 2 kg mass and 8 N for the 4 kg mass, making the 2 kg mass acceleration require a greater force.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Force And Laws Of Motion",
+     "section": "8.4.1 Mathematical formulation of second law of motion",
+     "page": 94,
+     "quote": "Thus, F1 = m1 a1 = 2 kg × 5 m s-2 = 10 N; and F2 = m2 a2 = 4 kg × 2 m s-2 = 8 N. ⇒ F1 > F2 . Thus, accelerating a 2 kg mass at 5 m s-2 would require a greater force."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   }
+  ]
+ },
+ "Chapter 9": {
+  "seconds": 65,
+  "trace": [
+   "Scope: chapter 9, Gravitation",
+   "Sampled 9 passages across the chapter",
+   "Found 5 diagrams; drafted 4 questions, 4 passed the checks",
+   "Drafted 4 questions, 4 passed the checks"
+  ],
+  "requested": 6,
+  "questions": [
+   {
+    "type": "diagram",
+    "question": "In the diagram, what does the variable 'd' represent between the two spherical objects A and B?",
+    "options": [
+     "The radius of object A",
+     "The radius of object B",
+     "The total surface-to-surface distance between the objects",
+     "The distance between the centres of the two objects"
+    ],
+    "answer": "The distance between the centres of the two objects",
+    "explanation": "The double-headed arrow for 'd' connects the center point of object A to the center point of object B, which is used in the gravitational force formula.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Gravitation",
+     "section": "9.1.1 Universal law of gravitation",
+     "page": 101,
+     "quote": "Fig. 9.2: The gravitational force between two uniform objects is directed along the line joining their centres."
+    },
+    "figure_id": "69e08579d00d-f57"
+   },
+   {
+    "type": "diagram",
+    "question": "Based on the positions of the objects in the beaker shown in the diagram, which statement best explains why the cork floats while the iron nail sinks?",
+    "options": [
+     "The upthrust of water on the iron nail is greater than its weight.",
+     "The cork has a higher density than water, and the nail has a lower density.",
+     "Both objects have equal densities, but different masses.",
+     "The density of the cork is less than water, and the density of the iron nail is greater than water."
+    ],
+    "answer": "The density of the cork is less than water, and the density of the iron nail is greater than water.",
+    "explanation": "Objects with a density lower than the liquid will float (like the cork), while objects with a higher density will sink (like the iron nail).",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Gravitation",
+     "section": "9.5.3 Why objects float or sink when placed on the surface of water?",
+     "page": 108,
+     "quote": "Fig. 9.5: An iron nail sinks and a cork floats when placed on the surface of water."
+    },
+    "figure_id": "69e08579d00d-f59"
+   },
+   {
+    "type": "diagram",
+    "question": "Comparing the two parts of the diagram, why does the elongation of the string decrease when the stone is placed in the water in part (b)?",
+    "options": [
+     "The water pulls the stone downward with extra gravity.",
+     "The mass of the stone decreases when it gets wet.",
+     "The string stretches more easily when it becomes wet.",
+     "An upward buoyant force exerted by the water partially supports the stone's weight."
+    ],
+    "answer": "An upward buoyant force exerted by the water partially supports the stone's weight.",
+    "explanation": "The upward thrust of the fluid acts against the weight of the stone, reducing the tension and elongation in the supporting string.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Gravitation",
+     "section": "9.6 Archimedes’ Principle",
+     "page": 109,
+     "quote": "Fig. 9.6: (a) Observe the elongation of the rubber string due to the weight of a piece of stone suspended from it in air. (b) The elongation decreases as the stone is immersed"
+    },
+    "figure_id": "69e08579d00d-f60"
+   },
+   {
+    "type": "mcq",
+    "question": "According to the second law of motion, why doesn't the earth move towards a falling apple despite the gravitational attraction between them?",
+    "options": [
+     "The apple is in free fall while the earth remains completely stationary in space.",
+     "The gravitational force only acts on objects with a mass smaller than the earth.",
+     "Air resistance cancels out any movement of the earth toward the apple.",
+     "Acceleration is inversely proportional to the mass, and the earth's mass is immensely larger than the apple's."
+    ],
+    "answer": "Acceleration is inversely proportional to the mass, and the earth's mass is immensely larger than the apple's.",
+    "explanation": "Because acceleration is inversely proportional to mass, the huge mass of the earth results in a negligibly small acceleration towards the apple.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Gravitation",
+     "section": "9.1 Gravitation",
+     "page": 101,
+     "quote": "According to the second law of motion, for a given force, acceleration is inversely proportional to the mass of an object [Eq. (8.4)]. The mass of an apple is negligibly small compared to that of the earth. So, we do not see the earth moving towards the apple."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "Why does a sheet of paper reach the ground a little later than a stone when dropped simultaneously from the same height in air?",
+    "options": [
+     "The paper experiences more air resistance due to friction than the stone.",
+     "The paper is lighter, so it floats away from the earth's gravitational pull.",
+     "The stone has a greater acceleration due to gravity than the paper.",
+     "Gravity acts more strongly on stones than on thin sheets of paper."
+    ],
+    "answer": "The paper experiences more air resistance due to friction than the stone.",
+    "explanation": "Air resistance offers friction to falling objects, and the resistance offered to the paper is more than that offered to the stone.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Gravitation",
+     "section": "9.2.2 Motion of objects under the influence of gravitational force of the earth",
+     "page": 103,
+     "quote": "This happens because of air resistance. The air offers resistance due to friction to the motion of the falling objects. The resistance offered by air to the paper is more than the resistance offered to the stone."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "What happens to the mass of an object when it is moved from the earth to outer space?",
+    "options": [
+     "It becomes zero because outer space lacks an atmosphere.",
+     "It increases because there is no gravity in outer space.",
+     "It remains the same because mass is constant and does not change from place to place.",
+     "It decreases proportionally to the decrease in weight."
+    ],
+    "answer": "It remains the same because mass is constant and does not change from place to place.",
+    "explanation": "The mass of an object measures its inertia and remains constant regardless of whether it is on earth, the moon, or outer space.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Gravitation",
+     "section": "9.3 Mass",
+     "page": 105,
+     "quote": "It remains the same whether the object is on the earth, the moon or even in outer space. Thus, the mass of an object is constant and does not change from place to place."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   }
+  ]
+ },
+ "Chapter 10": {
+  "seconds": 17,
+  "trace": [
+   "Scope: chapter 10, Work And Energy",
+   "Sampled 9 passages across the chapter",
+   "Found 7 diagrams; drafted 4 questions, 4 passed the checks",
+   "Drafted 4 questions, 4 passed the checks"
+  ],
+  "requested": 6,
+  "questions": [
+   {
+    "type": "diagram",
+    "question": "Based on the force and displacement shown in the diagram, what is the work done on the block?",
+    "options": [
+     "0 J",
+     "1.14 J",
+     "15 J",
+     "56 J"
+    ],
+    "answer": "56 J",
+    "explanation": "Multiplying the applied force of 7 N by the displacement of 8 m gives 56 joules of work done.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Work And Energy",
+     "section": "10.1.3 Work done by a constant force",
+     "page": 115,
+     "quote": "Fig. 10.3"
+    },
+    "figure_id": "69e08579d00d-f63"
+   },
+   {
+    "type": "diagram",
+    "question": "What type of energy is primarily stored in the bow and string as shown in the diagram due to their change in shape?",
+    "options": [
+     "Chemical energy",
+     "Gravitational potential energy",
+     "Potential energy",
+     "Kinetic energy"
+    ],
+    "answer": "Potential energy",
+    "explanation": "The change in shape of the bow stores potential energy, which is subsequently released as the kinetic energy of the arrow.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Work And Energy",
+     "section": "10.2.3 Potential energy",
+     "page": 119,
+     "quote": "Fig. 10.6: An arrow and the stretched string on the bow."
+    },
+    "figure_id": "69e08579d00d-f65"
+   },
+   {
+    "type": "diagram",
+    "question": "According to the diagram, what does the height 'h' represent in the expression for gravitational potential energy?",
+    "options": [
+     "The horizontal distance traveled by the object",
+     "The vertical displacement from the ground to the object",
+     "The total path length taken to lift the object",
+     "The thickness of the object"
+    ],
+    "answer": "The vertical displacement from the ground to the object",
+    "explanation": "Gravitational potential energy is calculated using mgh, where h is the vertical height above the reference ground level.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Work And Energy",
+     "section": "10.2.4 Potential energy of an object at a height",
+     "page": 120,
+     "quote": "Fig. 10.7"
+    },
+    "figure_id": "69e08579d00d-f66"
+   },
+   {
+    "type": "mcq",
+    "question": "What two conditions must be satisfied for work to be done on an object according to the scientific conception?",
+    "options": [
+     "A force should act on an object and the object must be displaced.",
+     "The object must have mass and be moving at a constant velocity.",
+     "The object must increase its height and experience gravity.",
+     "Energy must be created and destroyed within the system."
+    ],
+    "answer": "A force should act on an object and the object must be displaced.",
+    "explanation": "Science defines work based strictly on the presence of an applied force causing a displacement.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Work And Energy",
+     "section": "10.1.1 Not much ‘work’ in spite of working hard!",
+     "page": 114,
+     "quote": "A closer look at the above situations reveals that two conditions need to be satisfied for work to be done: (i) a force should act on an object, and (ii) the object must be displaced."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "When is the work done by a force considered to be negative?",
+    "options": [
+     "When the object remains completely stationary despite the force.",
+     "When the object moves with a uniform velocity along a flat surface.",
+     "When the force acts opposite to the direction of displacement.",
+     "When the force and displacement are in the same direction."
+    ],
+    "answer": "When the force acts opposite to the direction of displacement.",
+    "explanation": "Work is negative when the force is applied in the direction opposite to the object's displacement.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Work And Energy",
+     "section": "10.1.3 Work done by a constant force",
+     "page": 115,
+     "quote": "Work done is negative when the force acts opposite to the direction of displacement."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "How is the energy possessed by an object primarily measured?",
+    "options": [
+     "In terms of the time taken to stop moving.",
+     "By measuring its total mass and volume.",
+     "In terms of its capacity of doing work.",
+     "By determining its temperature and pressure."
+    ],
+    "answer": "In terms of its capacity of doing work.",
+    "explanation": "An object with energy has the capacity to exert a force and do work, which is how its energy is measured.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Work And Energy",
+     "section": "10.2 Energy",
+     "page": 116,
+     "quote": "The energy possessed by an object is thus measured in terms of its capacity of doing work."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   }
+  ]
+ },
+ "Chapter 11": {
+  "seconds": 73,
+  "trace": [
+   "Scope: chapter 11, Sound",
+   "Sampled 9 passages across the chapter",
+   "Found 13 diagrams; drafted 4 questions, 4 passed the checks",
+   "Drafted 4 questions, 4 passed the checks"
+  ],
+  "requested": 6,
+  "questions": [
+   {
+    "type": "diagram",
+    "question": "Based on the graphs shown in the diagram, how do the frequencies of the low-pitched sound and the high-pitched sound compare?",
+    "options": [
+     "The frequency cannot be determined from the wave shape.",
+     "The high-pitched sound has a higher frequency than the low-pitched sound.",
+     "Both sounds have the exact same frequency.",
+     "The low-pitched sound has a higher frequency than the high-pitched sound."
+    ],
+    "answer": "The high-pitched sound has a higher frequency than the low-pitched sound.",
+    "explanation": "Frequency represents how many wave cycles occur per second; the graph for the high-pitched sound visibly shows more complete wave oscillations within the same time span.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Sound",
+     "section": "11.2.2 Characteristics of a sound wave",
+     "page": 131,
+     "quote": "Fig. 11.7: Low pitch sound has low frequency and high pitch of sound has high frequency."
+    },
+    "figure_id": "69e08579d00d-f74"
+   },
+   {
+    "type": "diagram",
+    "question": "According to the reflection pattern shown in the diagram, what is the main purpose of placing a sound board behind a sound source?",
+    "options": [
+     "To absorb all the sound waves and reduce echo",
+     "To trap the sound behind the stage",
+     "To reflect and spread the sound evenly across the width of the hall",
+     "To focus all sound waves into a single concentrated point"
+    ],
+    "answer": "To reflect and spread the sound evenly across the width of the hall",
+    "explanation": "The curved surface reflects the diverging sound waves from the source into parallel or evenly distributed rays that travel forward towards the audience.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Sound",
+     "section": "11.3.3 Uses of multiple reflection of sound",
+     "page": 135,
+     "quote": "Fig. 11.13: Sound board used in a big hall."
+    },
+    "figure_id": "69e08579d00d-f78"
+   },
+   {
+    "type": "diagram",
+    "question": "In the nondestructive testing setup shown in the diagram, how is a structural defect or flaw detected inside the metal block?",
+    "options": [
+     "By noticing an increase in temperature around the block",
+     "By seeing the metal block crack open completely",
+     "By measuring the change in color of the metal block",
+     "By observing ultrasound waves reflecting back from the internal defect"
+    ],
+    "answer": "By observing ultrasound waves reflecting back from the internal defect",
+    "explanation": "When ultrasonic waves encounter a crack or flaw inside the metal block, they are reflected back rather than passing all the way through to the detectors.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Sound",
+     "section": "11.5 Applications of Ultrasound",
+     "page": 136,
+     "quote": "Fig. 11.14: Ultrasound is reflected back from the defective locations inside a metal block."
+    },
+    "figure_id": "69e08579d00d-f80"
+   },
+   {
+    "type": "mcq",
+    "question": "What is the relationship between the direction of particle oscillation and the direction of wave propagation in a longitudinal wave?",
+    "options": [
+     "Particles oscillate perpendicular to the direction of propagation",
+     "Particles oscillate parallel to the direction of propagation",
+     "Particles do not oscillate at all",
+     "Particles oscillate in a circular motion around their rest position"
+    ],
+    "answer": "Particles oscillate parallel to the direction of propagation",
+    "explanation": "In longitudinal waves, particles of the medium move in a direction parallel to the direction of propagation of the disturbance.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Sound",
+     "section": "11.2.1 Sound waves are longitudinal waves",
+     "page": 129,
+     "quote": "In these waves the individual particles of the medium move in a direction parallel to the direction of propagation of the disturbance."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "How does the speed of sound generally change when moving from a solid medium to a gaseous medium?",
+    "options": [
+     "It fluctuates randomly",
+     "It increases",
+     "It decreases",
+     "It stays exactly the same"
+    ],
+    "answer": "It decreases",
+    "explanation": "The speed of sound decreases when we transition from a solid state to a gaseous state.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Sound",
+     "section": "11.2.3 Speed of sound in different media",
+     "page": 133,
+     "quote": "The speed of sound decreases when we go from solid to gaseous state."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "What is the primary method used to reduce excessive reverberation in a large auditorium or big hall?",
+    "options": [
+     "Installing large mirrors to reflect sound waves away",
+     "Increasing the volume of the sound source",
+     "Removing all seats from the auditorium",
+     "Covering the roof and walls with sound-absorbent materials"
+    ],
+    "answer": "Covering the roof and walls with sound-absorbent materials",
+    "explanation": "To reduce reverberation, the roof and walls of auditoriums are covered with sound-absorbent materials like compressed fibreboard, rough plaster, or draperies.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Sound",
+     "section": "11.3.2 Reverberation",
+     "page": 134,
+     "quote": "To reduce reverberation, the roof and walls of the auditorium are generally covered with sound-absorbent materials like compressed fibreboard, rough plaster or draperies."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   }
+  ]
+ },
+ "Chapter 12": {
+  "seconds": 20,
+  "trace": [
+   "Scope: chapter 12, Improvement In Food Resources",
+   "Sampled 9 passages across the chapter",
+   "Found 7 diagrams; drafted 3 questions, 3 passed the checks",
+   "Drafted 4 questions, 3 passed the checks"
+  ],
+  "requested": 6,
+  "questions": [
+   {
+    "type": "diagram",
+    "question": "What purpose does the group of animals shown in the diagram primarily serve in agricultural management?",
+    "options": [
+     "Wool and fiber harvesting",
+     "Milk production",
+     "Draught labour for tilling",
+     "Meat and egg production exclusively"
+    ],
+    "answer": "Milk production",
+    "explanation": "Milch animals are dairy animals raised for milk production, unlike draught animals which are used for farm labour.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Improvement In Food Resources",
+     "section": "12.2.1 Cattle farming",
+     "page": 147,
+     "quote": "Fig. 12.3: Indigenous milch breed of cattle"
+    },
+    "figure_id": "69e08579d00d-f83"
+   },
+   {
+    "type": "diagram",
+    "question": "Based on the pattern shown in the diagram, how are the different crops arranged in the field during intercropping?",
+    "options": [
+     "Rotated seasonally one after another",
+     "Randomly mixed together across the field",
+     "Planted in alternating rows",
+     "Grown in separate distant fields"
+    ],
+    "answer": "Planted in alternating rows",
+    "explanation": "Intercropping involves growing two or more crops simultaneously in a definite pattern, such as alternating rows.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Improvement In Food Resources",
+     "section": "12.1.2 Crop production management",
+     "page": 145,
+     "quote": "Fig. 12.2: Intercropping"
+    },
+    "figure_id": "69e08579d00d-f82"
+   },
+   {
+    "type": "diagram",
+    "question": "What is the primary function of the equipment shown in part (b) of the diagram?",
+    "options": [
+     "To provide artificial heat to the beehive",
+     "To trap harmful pests away from the apiary",
+     "To incubate bee eggs",
+     "To extract honey from honeycombs"
+    ],
+    "answer": "To extract honey from honeycombs",
+    "explanation": "Part (b) illustrates a honey extractor used to process harvested honeycombs in commercial bee farming.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Improvement In Food Resources",
+     "section": "12.2.4 Bee-keeping",
+     "page": 150,
+     "quote": "Fig. 12.7: (a) Arrangement of beehive in an apiary (b) honey extractor"
+    },
+    "figure_id": "69e08579d00d-f87"
+   },
+   {
+    "type": "mcq",
+    "question": "Which of the following describes the agronomic characteristics desired in cereal crops?",
+    "options": [
+     "Dwarfness to consume fewer nutrients",
+     "Tallness and profuse branching",
+     "Wider climatic adaptability only",
+     "High water retention capacity"
+    ],
+    "answer": "Dwarfness to consume fewer nutrients",
+    "explanation": "Dwarfness is desired in cereals so that less nutrients are consumed by these crops.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Improvement In Food Resources",
+     "section": "12.1.1 Crop variety improvement",
+     "page": 142,
+     "quote": "Dwarfness is desired in cereals, so that less nutrients are consumed by these crops."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "How are crops arranged during inter-cropping?",
+    "options": [
+     "A few rows of one crop alternating with a few rows of a second crop",
+     "In a pre-planned succession over different seasons",
+     "Only one single crop per field in rotation",
+     "Randomly mixed together across the field"
+    ],
+    "answer": "A few rows of one crop alternating with a few rows of a second crop",
+    "explanation": "Inter-cropping is growing two or more crops simultaneously in a definite pattern with a few rows of one crop alternating with a few rows of a second crop.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Improvement In Food Resources",
+     "section": "12.1.2 Crop production management",
+     "page": 145,
+     "quote": "A few rows of one crop alternate with a few rows of a second crop, for example, soyabean + maize, or finger millet (bajra) + cowpea (lobia)."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   },
+   {
+    "type": "mcq",
+    "question": "Why are exotic or foreign cattle breeds typically selected in cattle farming?",
+    "options": [
+     "For draught labour in agricultural work",
+     "For excellent resistance to diseases",
+     "For producing high amounts of draught milk",
+     "For long lactation periods"
+    ],
+    "answer": "For long lactation periods",
+    "explanation": "Exotic or foreign breeds are selected for long lactation periods, whereas local breeds show excellent resistance to diseases.",
+    "source": {
+     "document": "sci_9.pdf",
+     "chapter": "Improvement In Food Resources",
+     "section": "12.2.1 Cattle farming",
+     "page": 147,
+     "quote": "Exotic or foreign breeds (for example, Jersey, Brown Swiss) are selected for long lactation periods, while local breeds (for example, Red Sindhi, Sahiwal) show excellent resistance to diseases."
+    },
+    "figure_id": null,
+    "quote_support": 1.0
+   }
+  ]
+ }
+}

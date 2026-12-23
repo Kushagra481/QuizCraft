@@ -82,8 +82,12 @@ EXPAND = ChatPromptTemplate.from_messages([
 
 GRADE = ChatPromptTemplate.from_messages([
     ("system", "You select textbook passages for a quiz writer. " + DATA_RULE),
-    ("human", "Topic: {topic}\n\n{passages}\n\nList the IDs of the passages that contain facts "
-              "about this topic. Leave the list empty if none do."),
+    ("human", "Topic: {topic}\n\n{passages}\n\nFirst decide if the passages teach this topic, "
+              "using only what they say. A student should be able to learn several facts about the "
+              "topic itself from them. Naming it in passing, or teaching a neighbouring topic, does "
+              "not count. A short section on a narrow topic does count, and so does a topic taught "
+              "under another name.\nThen list the IDs of the passages that teach it. Leave the list "
+              "empty if it is not taught."),
 ])
 
 GENERATE = ChatPromptTemplate.from_messages([

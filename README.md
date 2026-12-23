@@ -47,14 +47,17 @@ the answer was returned.
 | Set-up | Right passage first | In top 3 | In top 6 |
 |---|---|---|---|
 | Original: 500-word chunks, embeddings only | 55% | 68% | 79% |
-| New chunks, embeddings only | 79% | 89% | 97% |
+| New chunks, embeddings only | 79% | 87% | 97% |
 | New chunks, hybrid | 82% | 89% | 100% |
 | **New chunks, hybrid and reranker** | **82%** | **97%** | **100%** |
 
-The new top 3 is also half as long: about 708 words, down from 1,490. The questions were written
+The new top 3 is also half as long: about 703 words, down from 1,490. The questions were written
 while building this, so treat the scores as a guide and not as an independent test.
 
 Run it yourself, with no API key: `python -m eval.retrieval_eval`
+
+More evals cover the textbook's own exercises, off-topic requests, quiz quality and wrong answer keys:
+see the [results](eval/RESULTS.md) and [how they work](eval/README.md).
 
 ## Deploy
 

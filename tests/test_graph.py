@@ -90,3 +90,10 @@ def test_chapter_requests_use_metadata(library, embedder, topic, message):
 def test_empty_library_asks_for_a_pdf(embedder):
     from backend.library import Library
     assert "Add a PDF" in run(Library(), embedder, ScriptedLLM([[]], [[]])).message
+
+
+def test_topic_only_mentioned_in_passing_is_declined(library, embedder):
+    llm = ScriptedLLM([[draft()]], [GOOD], taught=False)
+    quiz = run(library, embedder, llm, topic="nuclear fission")
+    assert quiz.questions == [] and "do not seem to cover" in quiz.message
+    assert "DraftQuiz" not in [name for name, _ in llm.calls]
