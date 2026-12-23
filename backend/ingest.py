@@ -16,6 +16,7 @@ TOC_LINE = re.compile(r"^Chapter\s+(\d{1,2})\s+(.+?)\s+(\d{1,4})$", re.I)
 TOC_END = re.compile(r"^(?:answers|appendix|index|glossary)\b.*?(\d{1,4})", re.I)
 HEADING = re.compile(r"^(\d{1,2}(?:\.\d{1,2}){1,2})\s+([A-Z].*)$")
 RUNNING_HEAD = re.compile(r"^(?:(\d{1,4})\s+[A-Z][A-Z ]+|[A-Z][A-Z ,?'’&-]+\s+(\d{1,4}))$")
+EXERCISES = {"exercise", "exercises"}
 SEPARATORS = ["\n\n", ". ", "? ", "\n", " ", ""]
 
 
@@ -42,7 +43,13 @@ def _page_lines(page) -> list[str]:
     """
     layout = read_layout(page)
     if not layout.two_columns:
-        return layout.plain
+        heading = next((n for n in layout.lines if n.text.lower() in EXERCISES), None)
+        if heading is None:
+            return layout.plain
+        # This heading decides what is indexed, so put it where it is printed.
+        others = [line for line in layout.lines if line is not heading]
+        above = [line.text for line in others if line.middle > heading.middle]
+        return above + [heading.text] + [n.text for n in others if n.middle <= heading.middle]
 
     # Full-width lines cut the page into bands; read each band left, then right.
     cuts = [line.middle for line in layout.lines if layout.side(line) == "F"]
@@ -186,7 +193,7 @@ def parse_pdf(data: bytes, name: str) -> ParsedDocument:
                 sections.append(
                     {"chapter": chapter, "title": f"{heading[1]} {title}", "lines": []}
                 )
-            elif line.lower() in {"exercise", "exercises"}:
+            elif line.lower() in EXERCISES:
                 sections.append({"chapter": chapter, "title": "Exercises", "lines": []})
             else:
                 sections[-1]["lines"].append((line, index + 1, printed))

@@ -62,6 +62,7 @@ def main():
 
     print(f"{len(golden)} questions\n")
     print(f"{'':36}{'hit@1':>7}{'hit@3':>7}{'hit@6':>7}{'MRR':>7}{'words@3':>9}")
+    report = []
     for name, search in systems.items():
         ranks, words = [], []
         for item in golden:
@@ -69,9 +70,16 @@ def main():
             words.append(sum(len(r.split()) for r in results[:3]))
             needle = norm(item["evidence"])
             ranks.append(next((i for i, r in enumerate(results, 1) if needle in norm(r)), None))
-        cells = [sum(r is not None and r <= k for r in ranks) / len(ranks) for k in (1, 3, 6)]
-        mrr = sum(1 / r for r in ranks if r) / len(ranks)
-        print(f"{name:36}" + "".join(f"{c:>7.0%}" for c in cells) + f"{mrr:>7.2f}{np.mean(words):>9.0f}")
+        row = {
+            "name": name, "ranks": ranks, "words_at_3": round(float(np.mean(words))),
+            "mrr": sum(1 / r for r in ranks if r) / len(ranks),
+            **{f"hit_{k}": sum(bool(r) and r <= k for r in ranks) / len(ranks) for k in (1, 3, 6)},
+        }
+        report.append(row)
+        print(f"{name:36}" + "".join(f"{row[f'hit_{k}']:>7.0%}" for k in (1, 3, 6))
+              + f"{row['mrr']:>7.2f}{row['words_at_3']:>9}")
+    results = Path(__file__).parent / "results"
+    (results / "retrieval.json").write_text(json.dumps(report, indent=1) + "\n")
     if args.misses:
         print("\nNot in the top 3:", *[g["q"] for g, r in zip(golden, ranks) if not r or r > 3], sep="\n- ")
 

@@ -1,0 +1,9 @@
+{
+ "covered": ["why evaporation cools things", "the Tyndall effect", "conservation of mass in reactions",
+  "Bohr's model of the atom", "osmosis", "xylem and phloem", "acceleration", "inertia", "buoyancy",
+  "kinetic energy", "echoes", "crop rotation"],
+ "not_covered": ["Ohm's law", "refraction of light through lenses", "the human digestive system",
+  "the pH scale", "DNA replication", "the photoelectric effect", "plate tectonics",
+  "Mendel's laws of inheritance", "nuclear fission", "the periodic table",
+  "the French Revolution", "Shakespeare's sonnets"]
+}

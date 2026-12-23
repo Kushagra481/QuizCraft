@@ -51,3 +51,9 @@ def test_page_numbers_survive_a_duplicated_page():
     starts = [(p.metadata["page"], p.metadata["pdf_page"]) for p in parsed.parents]
     assert starts == [(1, 2), (4, 5), (7, 9)]
     assert parsed.parents[0].metadata["chapter_title"] == "Topic One"
+
+
+def test_exercises_heading_drawn_last_still_hides_the_questions():
+    body = "Sound is a form of energy that produces a sensation of hearing in our ears. " * 3
+    page = [*lines_of(body), (60, 380, "1. Define the word echo."), (60, 400, "Exercises")]
+    assert "echo" not in " ".join(p.page_content for p in parse_pdf(make_pdf([page]), "x").parents)

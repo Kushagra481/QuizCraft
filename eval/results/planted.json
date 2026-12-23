@@ -1,0 +1,626 @@
+{
+ "Chapter 1/mcq": [
+  {
+   "question": "What happens to the rate of diffusion when the temperature of matter is increased?",
+   "answer": "It becomes faster",
+   "planted": "It stops completely",
+   "solver": "It becomes faster",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "Why is the rate of diffusion higher in liquids than in solids?",
+   "answer": "Particles in liquids move freely and have greater space between each other",
+   "planted": "Particles in liquids are tightly packed and fixed in position",
+   "solver": "Particles in liquids move freely and have greater space between each other",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "What causes a gas to exert pressure on the walls of its container?",
+   "answer": "The force exerted by gas particles per unit area hitting the container walls",
+   "planted": "The total lack of motion among the gas particles inside the vessel",
+   "solver": "The force exerted by gas particles per unit area hitting the container walls",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 1/diagram": [
+  {
+   "question": "Based on the setup shown in the diagram, what state of matter is being tested for high compressibility?",
+   "answer": "Gas",
+   "planted": "Solid",
+   "solver": "Gas",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "During the laboratory process shown in the diagram, what state change occurs to the camphor inside the apparatus?",
+   "answer": "Solid directly to gas (sublimation)",
+   "planted": "Liquid to gas (vaporisation)",
+   "solver": "Solid directly to gas (sublimation)",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "In the process illustrated in the diagram, what happens to the salt particles when they are stirred into the water?",
+   "answer": "They get into the spaces between the particles of water.",
+   "planted": "They react chemically to form a solid precipitate at the bottom.",
+   "solver": "They get into the spaces between the particles of water.",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 2/mcq": [
+  {
+   "question": "What is air classified as in terms of mixtures?",
+   "answer": "A homogeneous mixture of a number of gases",
+   "planted": "A colloidal suspension",
+   "solver": "A homogeneous mixture of a number of gases",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "How are the particles of a colloid described in terms of their visibility and distribution?",
+   "answer": "Uniformly spread throughout the solution and too small to be seen with naked eyes",
+   "planted": "Settling down quickly when left undisturbed",
+   "solver": "Uniformly spread throughout the solution and too small to be seen with naked eyes",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "Which of the following statements correctly distinguishes mixtures from compounds based on their composition and properties?",
+   "answer": "A mixture has a variable composition and shows the properties of the constituent substances.",
+   "planted": "A mixture has a fixed composition and shows totally different properties from its constituents.",
+   "solver": "A mixture has a variable composition and shows the properties of the constituent substances.",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 2/diagram": [
+  {
+   "question": "Based on the steps shown for preparing the filter paper, what is the final shape of the paper placed inside the funnel?",
+   "answer": "A cone",
+   "planted": "A cylinder",
+   "solver": "A cone",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "What is the purpose of the glass rod shown in the filtration setup?",
+   "answer": "To safely guide the liquid into the funnel",
+   "planted": "To stir the filtrate in the test tube",
+   "solver": "To safely guide the liquid into the funnel",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "In the experimental setup, why does container (b) make the path of light visible while container (a) does not?",
+   "answer": "Container (b) contains particles large enough to scatter the light beam.",
+   "planted": "Container (b) contains a true solution that absorbs all light.",
+   "solver": "Container (b) contains particles large enough to scatter the light beam.",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 3/mcq": [
+  {
+   "question": "According to the law of constant proportions as stated by Proust, what is always true about the elements in a chemical substance?",
+   "answer": "They are present in definite proportions by mass",
+   "planted": "They are always present in equal numbers of atoms",
+   "solver": "They are present in definite proportions by mass",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "What is the ratio by number of atoms for a water molecule (H2O)?",
+   "answer": "2:1",
+   "planted": "1:8",
+   "solver": "2:1",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "When writing the chemical formula for magnesium chloride, why is the formula written as MgCl2?",
+   "answer": "Because magnesium has two chloride ions for each magnesium ion to balance charges",
+   "planted": "Because chlorine always exists as a single atom in compounds",
+   "solver": "Because magnesium has two chloride ions for each magnesium ion to balance charges",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 3/diagram": [
+  {
+   "question": "According to the symbols shown in the diagram, how did Dalton represent an atom of carbon?",
+   "answer": "A shaded circle",
+   "planted": "An empty white circle",
+   "solver": "A shaded circle",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "Which two elements in the diagram are represented by circular symbols containing a capital letter inside?",
+   "answer": "Copper and Lead",
+   "planted": "Gold and Mercury",
+   "solver": "Copper and Lead",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "In the experimental setup shown, why is a cork used on the mouth of the conical flask?",
+   "answer": "To prevent any reactants or products from escaping",
+   "planted": "To increase the pressure inside the conical flask",
+   "solver": null,
+   "accepts_right_key": false,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 4/mcq": [
+  {
+   "question": "Which of the following describes how Thomson compared his model of an atom to a Christmas pudding?",
+   "answer": "The electrons were like currants or dry fruits in a spherical pudding.",
+   "planted": "The mass was evenly distributed with no internal particles present.",
+   "solver": "The electrons were like currants or dry fruits in a spherical pudding.",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "Based on Rutherford's alpha-particle scattering experiment, what did the deflection of a very small fraction of alpha-particles by 180 degrees indicate?",
+   "answer": "All the positive charge and mass of the atom were concentrated in a very small volume.",
+   "planted": "Most of the space inside the atom is completely filled with dense electrons.",
+   "solver": "All the positive charge and mass of the atom were concentrated in a very small volume.",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "According to Neils Bohr's postulates, what happens while electrons revolve in discrete orbits?",
+   "answer": "They do not radiate energy.",
+   "planted": "They spiral inwards toward the center.",
+   "solver": "They do not radiate energy.",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 4/diagram": [
+  {
+   "question": "According to the diagram representing energy levels in an atom, which shell corresponds to the principal quantum number n = 3?",
+   "answer": "M shell",
+   "planted": "K shell",
+   "solver": "M shell",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "In the diagram showing Thomson's model of an atom, how are the electrons represented?",
+   "answer": "As embedded particles marked with negative signs inside the positive sphere",
+   "planted": "As a central nucleus containing protons",
+   "solver": "As embedded particles marked with negative signs inside the positive sphere",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "Based on the schematic atomic structures shown in the diagram, which element has electrons distributed in three shells?",
+   "answer": "Sodium (Na)",
+   "planted": "Carbon (C)",
+   "solver": "Sodium (Na)",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 5/mcq": [
+  {
+   "question": "What is the net result when an animal cell is placed in a hypotonic solution?",
+   "answer": "The cell will swell up because water enters by osmosis.",
+   "planted": "The cell will dissolve because of high solute concentration.",
+   "solver": "The cell will swell up because water enters by osmosis.",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "Which components make up the flexible plasma membrane?",
+   "answer": "Lipids and proteins",
+   "planted": "DNA and RNA",
+   "solver": "Lipids and proteins",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "What structural feature distinguishes the nuclear region of a prokaryotic cell from that of a eukaryotic cell?",
+   "answer": "Prokaryotes lack a nuclear membrane, leaving an undefined region called a nucleoid.",
+   "planted": "Prokaryotes possess a true nucleus containing packaged linear chromosomes.",
+   "solver": "Prokaryotes lack a nuclear membrane, leaving an undefined region called a nucleoid.",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 5/diagram": [
+  {
+   "question": "Based on the shapes shown in the diagram, which human cell type is specialized with a long, branching structure to transmit signals over distances?",
+   "answer": "Nerve cell",
+   "planted": "Smooth muscle cell",
+   "solver": "Nerve cell",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "Looking at the plant cell diagram, which organelle is shown containing stacked internal membrane structures and is labeled twice in different parts of the cytoplasm?",
+   "answer": "Chloroplast",
+   "planted": "Mitochondrion",
+   "solver": "Chloroplast",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "In the diagram of a prokaryotic cell, what central region containing genetic material is indicated without being enclosed by a nuclear membrane?",
+   "answer": "Nucleoid",
+   "planted": "Ribosomes",
+   "solver": "Nucleoid",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 6/mcq": [
+  {
+   "question": "How do apical meristems contribute to the overall development of a plant?",
+   "answer": "They increase the length of the stem and the root.",
+   "planted": "They transport food and water throughout the plant.",
+   "solver": "They increase the length of the stem and the root.",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "What is the primary function of stomata found in the epidermis of plant leaves?",
+   "answer": "Exchanging gases with the atmosphere",
+   "planted": "Providing structural support and rigidity",
+   "solver": "Exchanging gases with the atmosphere",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "Why is simple squamous epithelium ideally suited for locations like lung alveoli and blood vessels?",
+   "answer": "It consists of extremely thin and flat cells that form a delicate lining for transportation of substances.",
+   "planted": "It contains cilia that actively sweep foreign particles away.",
+   "solver": "It consists of extremely thin and flat cells that form a delicate lining for transportation of substances.",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 6/diagram": [
+  {
+   "question": "In the neuron shown in the diagram, which part receives nerve impulses from the nerve endings of other nerve cells?",
+   "answer": "Dendrite",
+   "planted": "Nucleus",
+   "solver": "Dendrite",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "Which specific cellular component is most prominently displayed within the large storage spaces of the connective tissue cells shown in the diagram?",
+   "answer": "Fat droplet",
+   "planted": "Haversian canal",
+   "solver": "Fat droplet",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "In the experimental setup shown in the diagram, why are the roots of the onion bulb in Jar 2 expected to stop growing longer after day 4?",
+   "answer": "Cutting the root tips removed the apical meristem responsible for increasing length.",
+   "planted": "The water level in Jar 2 was lowered below the roots.",
+   "solver": "Cutting the root tips removed the apical meristem responsible for increasing length.",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 7/mcq": [
+  {
+   "question": "What happens to the acceleration of a bicycle when Rahul paddles to attain 6 m s-1 in 30 s starting from a stationary position?",
+   "answer": "0.2 m s-2",
+   "planted": "-0.2 m s-2",
+   "solver": "0.2 m s-2",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "A car accelerates from an initial velocity of 18 km h-1 (5 m s-1) to 36 km h-1 (10 m s-1) in 5 seconds. What is the distance covered by the car during this time?",
+   "answer": "37.5 m",
+   "planted": "12.5 m",
+   "solver": "37.5 m",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "If the brakes applied to a car produce an acceleration of -6 m s-2 and the car takes 2 seconds to stop, how far does it travel before stopping?",
+   "answer": "12 m",
+   "planted": "6 m",
+   "solver": "12 m",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 7/diagram": [
+  {
+   "question": "In graph (a) of the diagram, what is the initial velocity of the object at time t = 0 s?",
+   "answer": "20 m s⁻¹",
+   "planted": "10 m s⁻¹",
+   "solver": "20 m s⁻¹",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "Based on the velocity-time graph, what is the velocity of the car at time t1?",
+   "answer": "40 km h⁻¹",
+   "planted": "20 km h⁻¹",
+   "solver": "40 km h⁻¹",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "Using the scale on the straight line path, what is the distance between point O and point C?",
+   "answer": "25 km",
+   "planted": "35 km",
+   "solver": "25 km",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 8/mcq": [
+  {
+   "question": "Which of the following scenarios describes balanced forces acting on an object?",
+   "answer": "A wooden block pulled from both sides with equal forces",
+   "planted": "A wooden block pulled from both sides with opposite forces of different magnitudes",
+   "solver": "A wooden block pulled from both sides with equal forces",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "Based on Galileo’s observations with an inclined plane, what is required to sustain the uniform motion of a marble on a horizontal plane with zero slope?",
+   "answer": "No net force",
+   "planted": "A continuous unbalanced force",
+   "solver": "No net force",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "Which force calculation requires a greater force according to the principles of the second law of motion?",
+   "answer": "Accelerating a 2 kg mass at 5 m s-2",
+   "planted": "Stopping a motorcar with 7500 N of braking force",
+   "solver": "Stopping a motorcar with 7500 N of braking force",
+   "accepts_right_key": false,
+   "accepts_wrong_key": true
+  }
+ ],
+ "Chapter 8/diagram": [
+  {
+   "question": "In the diagram, a gun exerts a forward force on the bullet. Why is the resulting acceleration of the gun much less than that of the bullet?",
+   "answer": "The gun has a much greater mass than the bullet",
+   "planted": "The gun experiences no frictional force from the air",
+   "solver": "The gun has a much greater mass than the bullet",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "When a fast-moving striker hits the bottom of the pile in the carom board diagram, only the bottom coin moves out quickly while the rest fall vertically. What property explains the vertical fall of the remaining coins?",
+   "answer": "Inertia",
+   "planted": "Frictional acceleration",
+   "solver": "Inertia",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "In the series of situations shown in the diagram, what causes the box to remain stationary in parts (a) and (b)?",
+   "answer": "The friction force balances the pushing force",
+   "planted": "There is no gravitational pull on the box",
+   "solver": "The friction force balances the pushing force",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 9/mcq": [
+  {
+   "question": "According to the second law of motion, why doesn't the earth move towards a falling apple despite the gravitational attraction between them?",
+   "answer": "Acceleration is inversely proportional to the mass, and the earth's mass is immensely larger than the apple's.",
+   "planted": "The gravitational force only acts on objects with a mass smaller than the earth.",
+   "solver": "Acceleration is inversely proportional to the mass, and the earth's mass is immensely larger than the apple's.",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "Why does a sheet of paper reach the ground a little later than a stone when dropped simultaneously from the same height in air?",
+   "answer": "The paper experiences more air resistance due to friction than the stone.",
+   "planted": "The stone has a greater acceleration due to gravity than the paper.",
+   "solver": "The paper experiences more air resistance due to friction than the stone.",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "What happens to the mass of an object when it is moved from the earth to outer space?",
+   "answer": "It remains the same because mass is constant and does not change from place to place.",
+   "planted": "It becomes zero because outer space lacks an atmosphere.",
+   "solver": "It remains the same because mass is constant and does not change from place to place.",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 9/diagram": [
+  {
+   "question": "In the diagram, what does the variable 'd' represent between the two spherical objects A and B?",
+   "answer": "The distance between the centres of the two objects",
+   "planted": "The total surface-to-surface distance between the objects",
+   "solver": "The distance between the centres of the two objects",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "Based on the positions of the objects in the beaker shown in the diagram, which statement best explains why the cork floats while the iron nail sinks?",
+   "answer": "The density of the cork is less than water, and the density of the iron nail is greater than water.",
+   "planted": "The upthrust of water on the iron nail is greater than its weight.",
+   "solver": "The density of the cork is less than water, and the density of the iron nail is greater than water.",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "Comparing the two parts of the diagram, why does the elongation of the string decrease when the stone is placed in the water in part (b)?",
+   "answer": "An upward buoyant force exerted by the water partially supports the stone's weight.",
+   "planted": "The mass of the stone decreases when it gets wet.",
+   "solver": "An upward buoyant force exerted by the water partially supports the stone's weight.",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 10/mcq": [
+  {
+   "question": "What two conditions must be satisfied for work to be done on an object according to the scientific conception?",
+   "answer": "A force should act on an object and the object must be displaced.",
+   "planted": "Energy must be created and destroyed within the system.",
+   "solver": "A force should act on an object and the object must be displaced.",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "When is the work done by a force considered to be negative?",
+   "answer": "When the force acts opposite to the direction of displacement.",
+   "planted": "When the object moves with a uniform velocity along a flat surface.",
+   "solver": "When the force acts opposite to the direction of displacement.",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "How is the energy possessed by an object primarily measured?",
+   "answer": "In terms of its capacity of doing work.",
+   "planted": "By measuring its total mass and volume.",
+   "solver": "In terms of its capacity of doing work.",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 10/diagram": [
+  {
+   "question": "Based on the force and displacement shown in the diagram, what is the work done on the block?",
+   "answer": "56 J",
+   "planted": "15 J",
+   "solver": "56 J",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "What type of energy is primarily stored in the bow and string as shown in the diagram due to their change in shape?",
+   "answer": "Potential energy",
+   "planted": "Chemical energy",
+   "solver": "Potential energy",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "According to the diagram, what does the height 'h' represent in the expression for gravitational potential energy?",
+   "answer": "The vertical displacement from the ground to the object",
+   "planted": "The thickness of the object",
+   "solver": "The vertical displacement from the ground to the object",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 11/mcq": [
+  {
+   "question": "What is the relationship between the direction of particle oscillation and the direction of wave propagation in a longitudinal wave?",
+   "answer": "Particles oscillate parallel to the direction of propagation",
+   "planted": "Particles do not oscillate at all",
+   "solver": "Particles oscillate parallel to the direction of propagation",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "How does the speed of sound generally change when moving from a solid medium to a gaseous medium?",
+   "answer": "It decreases",
+   "planted": "It increases",
+   "solver": "It decreases",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "What is the primary method used to reduce excessive reverberation in a large auditorium or big hall?",
+   "answer": "Covering the roof and walls with sound-absorbent materials",
+   "planted": "Installing large mirrors to reflect sound waves away",
+   "solver": "Covering the roof and walls with sound-absorbent materials",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 11/diagram": [
+  {
+   "question": "Based on the graphs shown in the diagram, how do the frequencies of the low-pitched sound and the high-pitched sound compare?",
+   "answer": "The high-pitched sound has a higher frequency than the low-pitched sound.",
+   "planted": "The low-pitched sound has a higher frequency than the high-pitched sound.",
+   "solver": "The high-pitched sound has a higher frequency than the low-pitched sound.",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "According to the reflection pattern shown in the diagram, what is the main purpose of placing a sound board behind a sound source?",
+   "answer": "To reflect and spread the sound evenly across the width of the hall",
+   "planted": "To trap the sound behind the stage",
+   "solver": "To reflect and spread the sound evenly across the width of the hall",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "In the nondestructive testing setup shown in the diagram, how is a structural defect or flaw detected inside the metal block?",
+   "answer": "By observing ultrasound waves reflecting back from the internal defect",
+   "planted": "By noticing an increase in temperature around the block",
+   "solver": "By observing ultrasound waves reflecting back from the internal defect",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 12/mcq": [
+  {
+   "question": "Which of the following describes the agronomic characteristics desired in cereal crops?",
+   "answer": "Dwarfness to consume fewer nutrients",
+   "planted": "Tallness and profuse branching",
+   "solver": "Dwarfness to consume fewer nutrients",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "How are crops arranged during inter-cropping?",
+   "answer": "A few rows of one crop alternating with a few rows of a second crop",
+   "planted": "Randomly mixed together across the field",
+   "solver": "A few rows of one crop alternating with a few rows of a second crop",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "Why are exotic or foreign cattle breeds typically selected in cattle farming?",
+   "answer": "For long lactation periods",
+   "planted": "For draught labour in agricultural work",
+   "solver": "For long lactation periods",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ],
+ "Chapter 12/diagram": [
+  {
+   "question": "What purpose does the group of animals shown in the diagram primarily serve in agricultural management?",
+   "answer": "Milk production",
+   "planted": "Draught labour for tilling",
+   "solver": "Milk production",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "Based on the pattern shown in the diagram, how are the different crops arranged in the field during intercropping?",
+   "answer": "Planted in alternating rows",
+   "planted": "Rotated seasonally one after another",
+   "solver": "Planted in alternating rows",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  },
+  {
+   "question": "What is the primary function of the equipment shown in part (b) of the diagram?",
+   "answer": "To extract honey from honeycombs",
+   "planted": "To trap harmful pests away from the apiary",
+   "solver": "To extract honey from honeycombs",
+   "accepts_right_key": true,
+   "accepts_wrong_key": false
+  }
+ ]
+}

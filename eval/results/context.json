@@ -1,0 +1,442 @@
+{
+ "original/4.1": {
+  "question": "Compare the properties of electrons, protons and neutrons.",
+  "verdict": "full",
+  "reasoning": "The sentence 'Electrons are negatively charged, protons are positively charged and neutrons have no charges. The mass of an electron is about 1 2000 times the mass of an hydrogen atom. The mass of a proton and a neutron is taken as one unit each.' provides the properties."
+ },
+ "original/1.3": {
+  "question": "Give reason for the following observation: Naphthalene balls disappear with time without leaving any solid.",
+  "verdict": "none",
+  "reasoning": "The provided context contains sections on states of matter and plant tissues, but does not mention naphthalene balls or sublimation."
+ },
+ "new/6.1": {
+  "question": "Define the term tissue.",
+  "verdict": "full",
+  "reasoning": "The sentence 'A group of cells that are similar in structure and/or work together to achieve a particular function forms a tissue.' directly defines the term."
+ },
+ "new/12.3": {
+  "question": "What are the advantages of inter-cropping and crop rotation?",
+  "verdict": "full",
+  "reasoning": "The text explains the advantages of inter-cropping ('ensures maximum utilisation of the nutrients supplied, and also prevents pests and diseases... both crops can give better returns') and crop rotation ('two or three crops can be grown in a year with good harvests')."
+ },
+ "new/5.2": {
+  "question": "How is a prokaryotic cell different from a eukaryotic cell?",
+  "verdict": "full",
+  "reasoning": "The text explicitly states: 'In prokaryotes, beside the absence of a defined nuclear region, the membrane-bound cell organelles are also absent. On the other hand, the eukaryotic cells have nuclear membrane as well as membrane-enclosed organelles.'"
+ },
+ "original/3.5": {
+  "question": "Give the names of the elements present in quick lime.",
+  "verdict": "none",
+  "reasoning": "The provided text lists answers and chapters, but it does not state the names of the elements present in quick lime anywhere."
+ },
+ "original/8.3": {
+  "question": "Why is it advised to tie any luggage kept on the roof of a bus with a rope?",
+  "verdict": "none",
+  "reasoning": "The text discusses inertia, laws of motion, and falling bodies, but it does not mention luggage on the roof of a bus or why it should be tied with a rope."
+ },
+ "original/6.3": {
+  "question": "How are simple tissues different from complex tissues in plants?",
+  "verdict": "full",
+  "reasoning": "The text explains that simple permanent tissues are 'all made of one type of cells, which look like each other', whereas complex tissues 'are made of more than one type of cells' that coordinate to perform a common function (such as xylem and phloem)."
+ },
+ "original/11.1": {
+  "question": "What is sound and how is it produced?",
+  "verdict": "full",
+  "reasoning": "The text explains that sound is produced by vibrating objects (e.g., 'Sound is produced by vibrating objects', 'Vibration means a kind of rapid to and fro motion of an object')."
+ },
+ "new/3.3": {
+  "question": "What are polyatomic ions? Give examples.",
+  "verdict": "full",
+  "reasoning": "The text states: 'Clusters of atoms that act as an ion are called polyatomic ions. They carry a fixed charge on them.' Examples such as Mg(OH)2 and NaOH are provided."
+ },
+ "new/1.3": {
+  "question": "Give reason for the following observation: Naphthalene balls disappear with time without leaving any solid.",
+  "verdict": "none",
+  "reasoning": "None of the provided sentences mention naphthalene balls or sublimation."
+ },
+ "new/7.9": {
+  "question": "State whether this situation is possible and give an example: an object with a constant acceleration but with zero velocity.",
+  "verdict": "none",
+  "reasoning": "While the text discusses velocity and acceleration, it does not explicitly state whether an object can have constant acceleration and zero velocity simultaneously, nor does it provide such an example."
+ },
+ "new/12.4": {
+  "question": "What is genetic manipulation? How is it useful in agricultural practices?",
+  "verdict": "partial",
+  "reasoning": "The text discusses selecting crop varieties and hybridisation, and mentions 'Another way of improving the crop is by introducing a gene that would provide the desired characteristic. This results in genetically modified crops.' However, it does not define genetic manipulation or detail how it is useful in agricultural practices comprehensively enough to fully answer the question."
+ },
+ "new/3.5": {
+  "question": "Give the names of the elements present in quick lime.",
+  "verdict": "none",
+  "reasoning": "The provided context discusses symbols of elements, compounds, Dalton's work, and properties of metals and non-metals, but it does not mention quick lime or the elements present in it."
+ },
+ "original/9.4": {
+  "question": "Does the earth attract the moon with a force that is greater or smaller or the same as the force with which the moon attracts the earth? Why?",
+  "verdict": "full",
+  "reasoning": "The text states: 'According to the third law of motion, the apple does attract the earth.' and 'Extend the same argument for why the earth does not move towards the moon.' By Newton's third law, the force with which the earth attracts the moon is the same as the force with which the moon attracts the earth."
+ },
+ "new/4.4": {
+  "question": "Describe Bohr's model of the atom.",
+  "verdict": "full",
+  "reasoning": "The text explicitly states Niels Bohr's postulates: '(i) Only certain special orbits known as discrete orbits of electrons, are allowed inside the atom. (ii) While revolving in discrete orbits the electrons do not radiate energy.' It also mentions that these orbits or shells are called energy levels and represented by K, L, M, N... or n=1,2,3,4..."
+ },
+ "new/10.1": {
+  "question": "Reason out whether or not work is done: a donkey is carrying a load on its back.",
+  "verdict": "none",
+  "reasoning": "The context discusses scientific definitions of work involving a force acting on an object and the object being displaced, but it does not mention a donkey carrying a load."
+ },
+ "original/3.3": {
+  "question": "What are polyatomic ions? Give examples.",
+  "verdict": "partial",
+  "reasoning": "The context mentions polyatomic ions (e.g., in compounds formed with polyatomic ions and formulas like Mg(OH)2 and NaOH), but it neither defines what polyatomic ions are nor provides explicit examples defining them as a category."
+ },
+ "new/10.3": {
+  "question": "A battery lights a bulb. Describe the energy changes involved in the process.",
+  "verdict": "none",
+  "reasoning": "The context covers the law of conservation of energy and potential and kinetic energy transformations, but it does not describe a battery lighting a bulb or the energy changes specific to that process."
+ },
+ "original/5.2": {
+  "question": "How is a prokaryotic cell different from a eukaryotic cell?",
+  "verdict": "full",
+  "reasoning": "The context provides a direct comparison table and details outlining differences in size, nuclear region, chromosomes, and membrane-bound cell organelles between prokaryotic and eukaryotic cells."
+ },
+ "new/9.1": {
+  "question": "How does the force of gravitation between two objects change when the distance between them is reduced to half?",
+  "verdict": "none",
+  "reasoning": "The context provides the universal law of gravitation formula linking force and distance, but it does not state or calculate how the force changes specifically when the distance is reduced to half."
+ },
+ "original/6.1": {
+  "question": "Define the term tissue.",
+  "verdict": "none",
+  "reasoning": "The provided context discusses various plant and animal tissues, their types, and functions, but it does not contain a direct definition of the term 'tissue'."
+ },
+ "new/1.6": {
+  "question": "Give two reasons to justify: water at room temperature is a liquid.",
+  "verdict": "none",
+  "reasoning": "The context mentions that certain elements are liquid at room temperature (mercury and bromine) and discusses the states of matter and latent heat, but it does not provide two reasons to justify why water specifically is a liquid at room temperature."
+ },
+ "new/8.1": {
+  "question": "An object experiences a net zero external unbalanced force. Is it possible for the object to be travelling with a non-zero velocity?",
+  "verdict": "full",
+  "reasoning": "The text states that 'An object moves with a uniform velocity when the forces... acting on the object are balanced and there is no net external force on it' and that if force is removed 'the object would continue to move with the velocity it has acquired', which directly answers that an object can travel with a non-zero velocity when experiencing a net zero external unbalanced force."
+ },
+ "new/8.2": {
+  "question": "When a carpet is beaten with a stick, dust comes out of it. Explain.",
+  "verdict": "none",
+  "reasoning": "The provided context discusses particles of matter, solids, and colloids/Tyndall effect, but does not contain any information explaining why dust comes out of a carpet when beaten with a stick."
+ },
+ "original/6.4": {
+  "question": "Differentiate between parenchyma, collenchyma and sclerenchyma on the basis of their cell wall.",
+  "verdict": "full",
+  "reasoning": "The context explains parenchyma as consisting of 'relatively unspecialised cells with thin cell walls', collenchyma as having 'cells that are living, elongated and irregularly thickened at the corners', and sclerenchyma as having cells that 'are long and narrow as the walls are thickened due to lignin. Often these walls are so thick that there is no internal space inside the cell'. These sentences directly answer the question."
+ },
+ "original/11.4": {
+  "question": "Which characteristic of the sound helps you to identify your friend by his voice while sitting with others in a dark room?",
+  "verdict": "full",
+  "reasoning": "The context states that the 'quality or timber of sound is that characteristic which enables us to distinguish one sound from another having the same pitch and loudness', which directly answers the question about identifying a friend's voice."
+ },
+ "new/10.6": {
+  "question": "The potential energy of a freely falling object decreases progressively. Does this violate the law of conservation of energy? Why?",
+  "verdict": "full",
+  "reasoning": "The context explains that during the free fall of an object, 'the decrease in potential energy, at any point in its path, appears as an equal amount of increase in kinetic energy' and that 'the sum of the potential energy and kinetic energy of the object would be the same at all points' (the law of conservation of energy), which directly answers why the decrease does not violate the law."
+ },
+ "original/9.2": {
+  "question": "Gravitational force acts on all objects in proportion to their masses. Why then, a heavy object does not fall faster than a light object?",
+  "verdict": "none",
+  "reasoning": "The context mentions that acceleration due to gravity (g) is constant for all objects near the surface of the earth and does not depend on the mass of the object, but it does not directly answer why a heavy object does not fall faster than a light object in full detail."
+ },
+ "original/2.4": {
+  "question": "Explain the following giving examples: saturated solution.",
+  "verdict": "none",
+  "reasoning": "The text discusses solutions, solubility, and mentions a 'saturated solution' in table headers and context related to solubility at different temperatures, but it does not provide an explicit definition and example explaining what a saturated solution is."
+ },
+ "original/4.2": {
+  "question": "What are the limitations of J.J. Thomson's model of the atom?",
+  "verdict": "none",
+  "reasoning": "The context mentions that although Thomson's model explained that atoms are electrically neutral, 'the results of experiments carried out by other scientists could not be explained by this model', but it does not list or detail the specific limitations of J.J. Thomson's model in the provided chapter text excerpts."
+ },
+ "new/11.3": {
+  "question": "Why is sound wave called a longitudinal wave?",
+  "verdict": "full",
+  "reasoning": "The context states: 'In these waves the individual particles of the medium move in a direction parallel to the direction of propagation of the disturbance. The particles do not move from one place to another but they simply oscillate back and forth about their position of rest. This is exactly how a sound wave propagates, hence sound waves are longitudinal waves.'"
+ },
+ "new/5.1": {
+  "question": "Make a comparison and write down ways in which plant cells are different from animal cells.",
+  "verdict": "partial",
+  "reasoning": "The provided context discusses differences between plant and animal cells, specifically mentioning that animal cells have small vacuoles while plant cells have very large vacuoles."
+ },
+ "new/2.5": {
+  "question": "Classify each of the following as a homogeneous or heterogeneous mixture: soda water, wood, air, soil, vinegar, filtered tea.",
+  "verdict": "partial",
+  "reasoning": "The context mentions that soda water and air are homogeneous mixtures, but it does not provide information to classify wood, soil, vinegar, and filtered tea as homogeneous or heterogeneous."
+ },
+ "new/9.2": {
+  "question": "Gravitational force acts on all objects in proportion to their masses. Why then, a heavy object does not fall faster than a light object?",
+  "verdict": "full",
+  "reasoning": "The text explains that the acceleration experienced by an object during free fall is independent of its mass, meaning all objects should fall at the same rate."
+ },
+ "original/11.5": {
+  "question": "Flash and thunder are produced simultaneously. But thunder is heard a few seconds after the flash is seen, why?",
+  "verdict": "none",
+  "reasoning": "Item 4 is simply the question itself ('Flash and thunder are produced simultaneously. But thunder is heard a few seconds after the flash is seen, why?'), and the text does not provide an answer explaining this phenomenon."
+ },
+ "new/11.5": {
+  "question": "Flash and thunder are produced simultaneously. But thunder is heard a few seconds after the flash is seen, why?",
+  "verdict": "full",
+  "reasoning": "The text states: 'The sound of a thunder is heard a little later than the flash of light is seen. So, we can make out that sound travels with a speed which is much less than the speed of light.'"
+ },
+ "new/6.4": {
+  "question": "Differentiate between parenchyma, collenchyma and sclerenchyma on the basis of their cell wall.",
+  "verdict": "full",
+  "reasoning": "The text describes parenchyma (thin cell walls, loosely arranged), collenchyma (thickened at the corners), and sclerenchyma (walls thickened due to lignin, very thick)."
+ },
+ "new/4.1": {
+  "question": "Compare the properties of electrons, protons and neutrons.",
+  "verdict": "partial",
+  "reasoning": "The text mentions that 'electrons are negatively charged, protons are positively charged and neutrons have no charges' and notes their discovery and presence in the atom/nucleus, but does not provide a comprehensive property comparison table."
+ },
+ "original/12.1": {
+  "question": "Explain any one method of crop production which ensures high yield.",
+  "verdict": "full",
+  "reasoning": "The text explains methods such as crop rotation, intercropping, and crop variety improvement (e.g., hybridisation or genetically modified crops) which ensure high yield."
+ },
+ "original/6.2": {
+  "question": "How many types of elements together make up the xylem tissue? Name them.",
+  "verdict": "none",
+  "reasoning": "The provided context discusses phloem and its cell types, but it does not mention how many types of elements make up the xylem tissue or name them."
+ },
+ "original/8.1": {
+  "question": "An object experiences a net zero external unbalanced force. Is it possible for the object to be travelling with a non-zero velocity?",
+  "verdict": "full",
+  "reasoning": "The context states: 'An object moves with a uniform velocity when the forces (pushing force and frictional force) acting on the object are balanced and there is no net external force on it.' Thus, it explains that an object with a net zero external unbalanced force can travel with a non-zero (uniform) velocity."
+ },
+ "new/9.4": {
+  "question": "Does the earth attract the moon with a force that is greater or smaller or the same as the force with which the moon attracts the earth? Why?",
+  "verdict": "partial",
+  "reasoning": "The context mentions that according to the third law of motion, the apple (or moon) attracts the earth, and the earth attracts the apple (or moon), but it does not explicitly state whether the earth attracts the moon with a force greater, smaller, or the same as the force with which the moon attracts the earth in a comparative quantitative manner within the text segment."
+ },
+ "original/12.3": {
+  "question": "What are the advantages of inter-cropping and crop rotation?",
+  "verdict": "full",
+  "reasoning": "The context explains that inter-cropping ensures maximum utilisation of nutrients, prevents pests and diseases from spreading to all plants of one crop, and gives better returns. For crop rotation, it states that doing it properly allows two or three crops to be grown in a year with good harvests, and mentions they are beneficial in insect, pest, and weed control besides providing nutrients."
+ },
+ "new/12.1": {
+  "question": "Explain any one method of crop production which ensures high yield.",
+  "verdict": "full",
+  "reasoning": "The context mentions methods such as mixed cropping, inter-cropping, and crop rotation which ensure good harvests or better returns. Additionally, the use of fertilizers and high-yielding varieties are discussed."
+ },
+ "new/6.3": {
+  "question": "How are simple tissues different from complex tissues in plants?",
+  "verdict": "full",
+  "reasoning": "The context explicitly defines simple permanent tissues as being made of one type of cells, and complex tissues as being made of more than one type of cells that coordinate to perform a common function, giving examples such as xylem and phloem."
+ },
+ "original/9.1": {
+  "question": "How does the force of gravitation between two objects change when the distance between them is reduced to half?",
+  "verdict": "partial",
+  "reasoning": "The context presents the universal law of gravitation stating that force is inversely proportional to the square of the distance, but does not explicitly calculate or explain the specific outcome when the distance is reduced to half, though the formula is provided."
+ },
+ "original/12.4": {
+  "question": "What is genetic manipulation? How is it useful in agricultural practices?",
+  "verdict": "full",
+  "reasoning": "The context explains introducing a gene to provide desired characteristics resulting in genetically modified crops (genetic manipulation) and lists the factors for which variety improvement/usefulness is done, such as higher yield, improved quality, biotic and abiotic resistance, change in maturity duration, wider adaptability, and desirable agronomic characteristics."
+ },
+ "original/9.5": {
+  "question": "If the moon attracts the earth, why does the earth not move towards the moon?",
+  "verdict": "partial",
+  "reasoning": "The context explains why the earth does not move towards an apple by using the second and third laws of motion (acceleration is inversely proportional to mass, and the apple's mass is negligibly small compared to the earth), and immediately states: 'Extend the same argument for why the earth does not move towards the moon.' However, the text does not explicitly spell out the full answer for the moon itself, so the context is insufficient."
+ },
+ "new/9.5": {
+  "question": "If the moon attracts the earth, why does the earth not move towards the moon?",
+  "verdict": "full",
+  "reasoning": "The context explains why the earth does not move towards an apple by using the second and third laws of motion (acceleration is inversely proportional to mass, and the apple's mass is negligibly small compared to the earth), and immediately states: 'Extend the same argument for why the earth does not move towards the moon.' Since the text explicitly tells the reader to apply this exact mass/acceleration reasoning to the moon, the context allows a student to answer the question."
+ },
+ "original/5.3": {
+  "question": "What would happen if the plasma membrane ruptures or breaks down?",
+  "verdict": "none",
+  "reasoning": "The provided text does not contain any information about what happens if the plasma membrane ruptures or breaks down."
+ },
+ "original/12.2": {
+  "question": "Why are manure and fertilizers used in fields?",
+  "verdict": "full",
+  "reasoning": "The text states: 'To increase the yield, the soil can be enriched by supplying these nutrients in the form of manure and fertilizers.'"
+ },
+ "original/4.3": {
+  "question": "What are the limitations of Rutherford's model of the atom?",
+  "verdict": "full",
+  "reasoning": "The text explicitly states under 'Drawbacks of Rutherford’s model of the atom' that 'The revolution of the electron in a circular orbit is not expected to be stable... Thus, the revolving electron would lose energy and finally fall into the nucleus. If this were so, the atom should be highly unstable and hence matter would not exist in the form that we know.'"
+ },
+ "original/3.4": {
+  "question": "Write the chemical formula of magnesium chloride.",
+  "verdict": "none",
+  "reasoning": "Exercise question 4(a) asks for the chemical formula of magnesium chloride, but the provided context does not contain the answer or explanation of how to derive it."
+ },
+ "original/10.6": {
+  "question": "The potential energy of a freely falling object decreases progressively. Does this violate the law of conservation of energy? Why?",
+  "verdict": "none",
+  "reasoning": "The context mentions the question at the beginning of the chapter exercises but does not provide an answer or explanation for it."
+ },
+ "new/10.2": {
+  "question": "An object thrown at a certain angle to the ground moves in a curved path and falls back to the ground on the same horizontal line. What is the work done by the force of gravity on the object?",
+  "verdict": "partial",
+  "reasoning": "While the text mentions that 'the work done by gravity depends on the difference in vertical heights of the initial and final positions of the object and not on the path', and that the initial and final points lie on the same horizontal line, it does not explicitly state the final numerical or zero work done answer for this specific problem."
+ },
+ "new/5.3": {
+  "question": "What would happen if the plasma membrane ruptures or breaks down?",
+  "verdict": "none",
+  "reasoning": "The provided text discusses osmosis, diffusion, and the plasma membrane, but it does not contain any information about what would happen if the plasma membrane ruptures or breaks down."
+ },
+ "original/1.4": {
+  "question": "Arrange the following substances in increasing order of forces of attraction between the particles: water, sugar, oxygen.",
+  "verdict": "none",
+  "reasoning": "The text discusses liquids, gases, and diffusion, but does not state the increasing order of forces of attraction between water, sugar, and oxygen."
+ },
+ "original/2.6": {
+  "question": "How would you confirm that a colourless liquid given to you is pure water?",
+  "verdict": "none",
+  "reasoning": "The text discusses what 'pure' means to a scientist versus a common person, mixtures, solutions, and characteristics of particles of matter, but it does not provide a method to confirm if a given colourless liquid is pure water."
+ },
+ "new/1.4": {
+  "question": "Arrange the following substances in increasing order of forces of attraction between the particles: water, sugar, oxygen.",
+  "verdict": "none",
+  "reasoning": "The text mentions forces of attraction between particles in various activities and contexts (such as melting and solids/liquids/gases), but it does not explicitly arrange water, sugar, and oxygen in increasing order of forces of attraction between their particles."
+ },
+ "new/4.2": {
+  "question": "What are the limitations of J.J. Thomson's model of the atom?",
+  "verdict": "none",
+  "reasoning": "The provided text discusses J.J. Thomson's model of the atom and mentions that although it explained electrical neutrality, the results of experiments carried out by other scientists could not be explained by this model, but it does not specify what the actual limitations are."
+ },
+ "new/2.4": {
+  "question": "Explain the following giving examples: saturated solution.",
+  "verdict": "partial",
+  "reasoning": "The context explains saturated solutions with the sentence: 'At any particular temperature, a solution that has dissolved as much solute as it is capable of dissolving, is said to be a saturated solution. In other words, when no more solute can be dissolved in a solution at a given temperature, it is called a saturated solution.' However, it does not explicitly provide examples of a saturated solution."
+ },
+ "original/10.2": {
+  "question": "An object thrown at a certain angle to the ground moves in a curved path and falls back to the ground on the same horizontal line. What is the work done by the force of gravity on the object?",
+  "verdict": "full",
+  "reasoning": "The context mentions that 'the work done by gravity depends on the difference in vertical heights of the initial and final positions of the object and not on the path along which the object is moved.' Since the object starts and returns to the ground on the same horizontal line, the initial and final vertical heights are the same, meaning the net vertical displacement is zero, resulting in zero work done by gravity. This is supported by the context explaining that potential energy depends on vertical height difference."
+ },
+ "new/3.4": {
+  "question": "Write the chemical formula of magnesium chloride.",
+  "verdict": "full",
+  "reasoning": "The context explicitly gives the formula for magnesium chloride: 'For magnesium chloride, we write the symbol of cation (Mg2+) first followed by the symbol of anion (Cl- ). Then their charges are criss-crossed to get the formula. ... 4. Formula of magnesium chloride Formula : MgCl2'"
+ },
+ "new/2.6": {
+  "question": "How would you confirm that a colourless liquid given to you is pure water?",
+  "verdict": "none",
+  "reasoning": "The provided context discusses activities related to solutions, mixtures, volume dilution, and particles of matter, but it does not contain any information about how to confirm if a colourless liquid is pure water."
+ },
+ "new/11.4": {
+  "question": "Which characteristic of the sound helps you to identify your friend by his voice while sitting with others in a dark room?",
+  "verdict": "partial",
+  "reasoning": "The context mentions that \"The quality or timber of sound is that characteristic which enables us to distinguish one sound from another having the same pitch and loudness,\" but it does not explicitly explain how this helps identify a friend's voice in a dark room among others."
+ },
+ "new/5.4": {
+  "question": "What would happen to the life of a cell if there was no Golgi apparatus?",
+  "verdict": "none",
+  "reasoning": "The context details the functions of the Golgi apparatus (such as storage, modification, and packaging of products, and involvement in the formation of lysosomes), but it does not state what would happen to the life of a cell if the Golgi apparatus were absent."
+ },
+ "original/8.4": {
+  "question": "A batsman hits a cricket ball which then rolls on a level ground. After covering a short distance, the ball comes to rest. Why does the ball slow to a stop?",
+  "verdict": "partial",
+  "reasoning": "The context discusses forces, motion, and friction (e.g., mentioning that when we stop pedalling a bicycle it slows down, and friction forces acting between surfaces), but it does not specifically address a cricket ball rolling on level ground and coming to rest."
+ },
+ "new/12.2": {
+  "question": "Why are manure and fertilizers used in fields?",
+  "verdict": "full",
+  "reasoning": "The text explains that green manure helps in enriching the soil in nitrogen and phosphorus, and farm manure helps by enriching soil with nutrients and organic matter, increasing soil fertility, improving water holding capacity, drainage, and avoiding water logging. Fertilizers supply nitrogen, phosphorus, and potassium to ensure good vegetative growth, give rise to healthy plants, and are a factor in higher yields. Therefore, the context fully answers why manure and fertilizers are used."
+ },
+ "new/11.1": {
+  "question": "What is sound and how is it produced?",
+  "verdict": "full",
+  "reasoning": "The text states that sound is produced by vibrating objects and explains the mechanism of its production and propagation through a medium."
+ },
+ "original/5.4": {
+  "question": "What would happen to the life of a cell if there was no Golgi apparatus?",
+  "verdict": "none",
+  "reasoning": "The context mentions that the Golgi apparatus functions in the storage, modification, and packaging of substances manufactured in the cell, and is involved in the formation of lysosomes, but it does not state what would happen to the life of a cell if there was no Golgi apparatus."
+ },
+ "original/11.3": {
+  "question": "Why is sound wave called a longitudinal wave?",
+  "verdict": "full",
+  "reasoning": "The text explains that sound waves are called longitudinal waves because in these waves the individual particles of the medium move in a direction parallel to the direction of propagation of the disturbance, oscillating back and forth about their position of rest."
+ },
+ "new/6.2": {
+  "question": "How many types of elements together make up the xylem tissue? Name them.",
+  "verdict": "partial",
+  "reasoning": "The text states 'Xylem consists of tracheids, vessels, xylem parenchyma (Fig. 6.7 a,b,c) and xylem fibres', but it does not specify the exact number of types of elements."
+ },
+ "original/10.1": {
+  "question": "Reason out whether or not work is done: a donkey is carrying a load on its back.",
+  "verdict": "none",
+  "reasoning": "The context discusses work being done when a force displaces an object and mentions several examples like a donkey carrying a load, but does not provide the specific reasoning for a donkey carrying a load."
+ },
+ "original/1.6": {
+  "question": "Give two reasons to justify: water at room temperature is a liquid.",
+  "verdict": "none",
+  "reasoning": "The text discusses boiling points, melting points, states of matter, and forces of attraction, but it does not give two reasons to justify why water at room temperature is a liquid."
+ },
+ "original/2.5": {
+  "question": "Classify each of the following as a homogeneous or heterogeneous mixture: soda water, wood, air, soil, vinegar, filtered tea.",
+  "verdict": "partial",
+  "reasoning": "Exercise question 5 asks to 'Classify each of the following as a homogeneous or heterogeneous mixture: soda water, wood, air, soil, vinegar, filtered tea', but the answers/classification are not provided in the context."
+ },
+ "original/7.9": {
+  "question": "State whether this situation is possible and give an example: an object with a constant acceleration but with zero velocity.",
+  "verdict": "none",
+  "reasoning": "The provided text does not contain any information stating whether an object can have a constant acceleration and zero velocity, nor does it give an example of such a situation."
+ },
+ "original/10.3": {
+  "question": "A battery lights a bulb. Describe the energy changes involved in the process.",
+  "verdict": "none",
+  "reasoning": "The context discusses energy forms, the law of conservation of energy, kinetic energy, potential energy, and power, but it does not describe the specific energy changes involved when a battery lights a bulb."
+ },
+ "new/8.3": {
+  "question": "Why is it advised to tie any luggage kept on the roof of a bus with a rope?",
+  "verdict": "none",
+  "reasoning": "The context discusses inertia and how a sudden start makes passengers fall backwards, but it does not mention luggage on the roof of a bus or why it is advised to tie it with a rope."
+ },
+ "original/4.4": {
+  "question": "Describe Bohr's model of the atom.",
+  "verdict": "full",
+  "reasoning": "The text states that 'Neils Bohr’s model of the atom was more successful. He proposed that electrons are distributed in different shells with discrete energy around the nucleus' and mentions rules for electron distribution."
+ },
+ "original/2.1": {
+  "question": "Which separation technique will you apply for the separation of sodium chloride from its solution in water?",
+  "verdict": "none",
+  "reasoning": "The text lists 'Sodium chloride from its solution in water' under the exercises for separation techniques, but does not provide the specific technique required to separate them."
+ },
+ "original/8.2": {
+  "question": "When a carpet is beaten with a stick, dust comes out of it. Explain.",
+  "verdict": "none",
+  "reasoning": "The provided context discusses particles of matter, states of matter, and pressure/temperature, but does not contain any explanation regarding a carpet being beaten with a stick."
+ },
+ "new/1.7": {
+  "question": "Why is ice at 273 K more effective in cooling than water at the same temperature?",
+  "verdict": "full",
+  "reasoning": "The text explains that 'particles in water at 0oC (273 K) have more energy as compared to particles in ice at the same temperature' because ice absorbs latent heat of fusion during melting, meaning ice can absorb more heat from the surroundings for cooling."
+ },
+ "original/1.7": {
+  "question": "Why is ice at 273 K more effective in cooling than water at the same temperature?",
+  "verdict": "full",
+  "reasoning": "The text explicitly states that particles in water at 273 K have less energy than ice at the same temperature because ice requires latent heat of fusion, making ice more effective in cooling (as featured in question 7 of the exercises)."
+ },
+ "new/8.4": {
+  "question": "A batsman hits a cricket ball which then rolls on a level ground. After covering a short distance, the ball comes to rest. Why does the ball slow to a stop?",
+  "verdict": "none",
+  "reasoning": "The context mentions that a ball on the ground does not move forever when given a small hit, but it does not explain why a moving cricket ball rolls to a stop on level ground."
+ },
+ "original/5.1": {
+  "question": "Make a comparison and write down ways in which plant cells are different from animal cells.",
+  "verdict": "none",
+  "reasoning": "The text contains the exercise question asking to compare and write down ways in which plant cells are different from animal cells, but it does not provide the answer or comparison itself."
+ },
+ "new/2.1": {
+  "question": "Which separation technique will you apply for the separation of sodium chloride from its solution in water?",
+  "verdict": "full",
+  "reasoning": "The sentence \"We know that dissolved sodium chloride can be separated from water by the physical process of evaporation\" directly answers the question."
+ },
+ "new/4.3": {
+  "question": "What are the limitations of Rutherford's model of the atom?",
+  "verdict": "full",
+  "reasoning": "The section titled 'Drawbacks of Rutherford’s model of the atom' explains that a revolving electron would lose energy and fall into the nucleus making the atom unstable, which covers the limitations of the model."
+ }
+}
